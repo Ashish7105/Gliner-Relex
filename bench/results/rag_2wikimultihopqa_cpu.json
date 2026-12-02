@@ -1,0 +1,120 @@
+{
+ "dataset": "2wikimultihopqa",
+ "questions": 100,
+ "passages": 786,
+ "k": 5,
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "load_seconds": 93.5,
+ "ingest_seconds": 1031.3,
+ "ingest_ms_per_passage": 1312.1,
+ "graph": {
+  "units": 786,
+  "entities": 3418,
+  "rel_edges": 3016,
+  "mention_edges": 4897
+ },
+ "query_entity_link_rate": 0.99,
+ "retrieval": {
+  "dense": {
+   "R@2": 0.54,
+   "R@5": 0.7025,
+   "R@10": 0.7925,
+   "ms_per_query": 0.4
+  },
+  "bm25": {
+   "R@2": 0.5675,
+   "R@5": 0.7275,
+   "R@10": 0.7725,
+   "ms_per_query": 12.0
+  },
+  "dense+bm25": {
+   "R@2": 0.615,
+   "R@5": 0.7225,
+   "R@10": 0.775,
+   "ms_per_query": 0.4
+  },
+  "ours_graph": {
+   "R@2": 0.6525,
+   "R@5": 0.7325,
+   "R@10": 0.8025,
+   "ms_per_query": 1097.3
+  },
+  "ours_hybrid": {
+   "R@2": 0.5625,
+   "R@5": 0.72,
+   "R@10": 0.7925,
+   "ms_per_query": 1097.7
+  },
+  "ours_full": {
+   "R@2": 0.63,
+   "R@5": 0.74,
+   "R@10": 0.8075,
+   "ms_per_query": 1097.3
+  }
+ },
+ "qa": {
+  "dense+bm25": {
+   "n": 20,
+   "EM": 0.6,
+   "F1": 0.633,
+   "prompt_tokens": 10077,
+   "completion_tokens": 915,
+   "reasoning_tokens": 675,
+   "tokens_per_question": 549.6
+  },
+  "ours_full": {
+   "n": 20,
+   "EM": 0.6,
+   "F1": 0.6,
+   "prompt_tokens": 10294,
+   "completion_tokens": 1006,
+   "reasoning_tokens": 767,
+   "tokens_per_question": 565.0
+  },
+  "oracle": {
+   "n": 20,
+   "EM": 0.85,
+   "F1": 0.883,
+   "prompt_tokens": 6668,
+   "completion_tokens": 935,
+   "reasoning_tokens": 675,
+   "tokens_per_question": 380.1
+  }
+ },
+ "profile": {
+  "gliner_inference": {
+   "seconds": 867.69,
+   "calls": 922
+  },
+  "entity_resolution": {
+   "seconds": 177.16,
+   "calls": 5233
+  },
+  "query_entity_linking": {
+   "seconds": 108.44,
+   "calls": 100
+  },
+  "embedding": {
+   "seconds": 83.63,
+   "calls": 924
+  },
+  "ppr": {
+   "seconds": 1.25,
+   "calls": 100
+  },
+  "label_retrieval": {
+   "seconds": 0.7,
+   "calls": 1644
+  }
+ },
+ "pipeline_stats": {
+  "chunks": 822,
+  "band_verified": 787,
+  "fact_added": 3011,
+  "docs": 786,
+  "fact_evidence": 577,
+  "band_to_review": 616,
+  "types_reconciled": 511,
+  "fact_closed_new": 5
+ }
+}

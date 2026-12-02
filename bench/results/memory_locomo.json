@@ -1,0 +1,166 @@
+{
+ "bench": "locomo",
+ "k": 8,
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "load_seconds": 25.8,
+ "build_seconds": 306.3,
+ "items": 233,
+ "per_conv": [
+  {
+   "conv": 0,
+   "turns": 419,
+   "ingest_seconds": 178.2,
+   "graph": {
+    "units": 419,
+    "entities": 1218,
+    "rel_edges": 691,
+    "mention_edges": 1574
+   },
+   "queries": 152,
+   "ms_per_query": {
+    "dense": 0.1,
+    "bm25": 1.6,
+    "dense+bm25": 0.1,
+    "ours_graph": 86.5,
+    "ours_full": 86.5
+   }
+  },
+  {
+   "conv": 1,
+   "turns": 369,
+   "ingest_seconds": 103.8,
+   "graph": {
+    "units": 369,
+    "entities": 942,
+    "rel_edges": 715,
+    "mention_edges": 1327
+   },
+   "queries": 81,
+   "ms_per_query": {
+    "dense": 0.1,
+    "bm25": 1.4,
+    "dense+bm25": 0.1,
+    "ours_graph": 79.9,
+    "ours_full": 79.9
+   }
+  }
+ ],
+ "retrieval": {
+  "dense": {
+   "R@3": 0.3081,
+   "R@5": 0.4026,
+   "R@8": 0.4688,
+   "R@10": 0.5017,
+   "R@8_by_category": {
+    "multi-hop": 0.228,
+    "temporal": 0.635,
+    "open-domain": 0.273,
+    "single-hop": 0.487
+   }
+  },
+  "bm25": {
+   "R@3": 0.4128,
+   "R@5": 0.4652,
+   "R@8": 0.5236,
+   "R@10": 0.551,
+   "R@8_by_category": {
+    "multi-hop": 0.162,
+    "temporal": 0.81,
+    "open-domain": 0.273,
+    "single-hop": 0.526
+   }
+  },
+  "dense+bm25": {
+   "R@3": 0.3944,
+   "R@5": 0.4832,
+   "R@8": 0.5431,
+   "R@10": 0.5728,
+   "R@8_by_category": {
+    "multi-hop": 0.197,
+    "temporal": 0.825,
+    "open-domain": 0.227,
+    "single-hop": 0.548
+   }
+  },
+  "ours_graph": {
+   "R@3": 0.3403,
+   "R@5": 0.4097,
+   "R@8": 0.4779,
+   "R@10": 0.5017,
+   "R@8_by_category": {
+    "multi-hop": 0.195,
+    "temporal": 0.651,
+    "open-domain": 0.273,
+    "single-hop": 0.509
+   }
+  },
+  "ours_full": {
+   "R@3": 0.4109,
+   "R@5": 0.4738,
+   "R@8": 0.5395,
+   "R@10": 0.5674,
+   "R@8_by_category": {
+    "multi-hop": 0.235,
+    "temporal": 0.778,
+    "open-domain": 0.227,
+    "single-hop": 0.553
+   }
+  }
+ },
+ "qa": {
+  "dense+bm25": {
+   "n": 58,
+   "score": 0.301,
+   "by_category": {
+    "multi-hop": 0.106,
+    "temporal": 0.644,
+    "open-domain": 0.1,
+    "single-hop": 0.326
+   },
+   "prompt_tokens": 32161,
+   "completion_tokens": 2889,
+   "reasoning_tokens": 2176,
+   "tokens_per_question": 604.3
+  },
+  "ours_full": {
+   "n": 58,
+   "score": 0.335,
+   "by_category": {
+    "multi-hop": 0.158,
+    "temporal": 0.63,
+    "open-domain": 0.097,
+    "single-hop": 0.423
+   },
+   "prompt_tokens": 31653,
+   "completion_tokens": 3091,
+   "reasoning_tokens": 2328,
+   "tokens_per_question": 599.0
+  }
+ },
+ "profile": {
+  "entity_resolution": {
+   "seconds": 171.95,
+   "calls": 2918
+  },
+  "gliner_inference": {
+   "seconds": 109.7,
+   "calls": 1021
+  },
+  "embedding": {
+   "seconds": 19.58,
+   "calls": 1025
+  },
+  "query_entity_linking": {
+   "seconds": 18.99,
+   "calls": 233
+  },
+  "ppr": {
+   "seconds": 0.56,
+   "calls": 233
+  },
+  "label_retrieval": {
+   "seconds": 0.35,
+   "calls": 1576
+  }
+ }
+}

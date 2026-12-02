@@ -1,0 +1,48 @@
+@prefix ex: <http://example.org/> .
+
+ex:Amit_Rao ex:worksAt ex:Heritage_Hospitals .
+<< ex:Amit_Rao ex:worksAt ex:Heritage_Hospitals >> ex:confidence 0.896 ; ex:validFrom "2026-11-14" ; ex:source ex:chat_01:38-46:1b46e0 .
+ex:Amit_Rao ex:approved ex:awareness_campaign .
+<< ex:Amit_Rao ex:approved ex:awareness_campaign >> ex:confidence 0.876 ; ex:validFrom "2026-11-14" ; ex:source ex:chat_01:38-46:1b46e0 .
+ex:invoice ex:sentTo ex:Priya_Sharma .
+<< ex:invoice ex:sentTo ex:Priya_Sharma >> ex:confidence 0.832 ; ex:validFrom "2026-11-14" ; ex:source ex:chat_01:132-139:baeba7 .
+ex:invoice ex:sentTo ex:Amit_Rao .
+<< ex:invoice ex:sentTo ex:Amit_Rao >> ex:confidence 0.952 ; ex:validFrom "2026-11-14" ; ex:source ex:chat_01:132-139:baeba7 .
+ex:Priya_Sharma ex:sentTo ex:Amit_Rao .
+<< ex:Priya_Sharma ex:sentTo ex:Amit_Rao >> ex:confidence 1.000 ; ex:validFrom "2026-03-02" ; ex:source ex:email_01:hdr:amit rao .
+ex:Priya_Sharma ex:sentTo ex:Sunita_Rao .
+<< ex:Priya_Sharma ex:sentTo ex:Sunita_Rao >> ex:confidence 1.000 ; ex:validFrom "2026-03-02" ; ex:source ex:email_01:hdr:sunita rao .
+ex:Priya_Sharma ex:manages ex:Google_Ads .
+<< ex:Priya_Sharma ex:manages ex:Google_Ads >> ex:confidence 0.960 ; ex:validFrom "2026-03-01" ; ex:source ex:email_01:10-22:cf9ae1 .
+ex:Amit_Rao ex:hasRole ex:cardiologist .
+<< ex:Amit_Rao ex:hasRole ex:cardiologist >> ex:confidence 0.958 ; ex:validFrom "2026-03-02" ; ex:source ex:email_01:130-138:1b46e0 .
+ex:Sunita_Rao ex:worksAt ex:Heritage_Hospitals .
+<< ex:Sunita_Rao ex:worksAt ex:Heritage_Hospitals >> ex:confidence 0.961 ; ex:validFrom "2026-03-02" ; ex:source ex:email_01:182-192:14941e .
+ex:Sunita_Rao ex:hasRole ex:Head_of_Finance .
+<< ex:Sunita_Rao ex:hasRole ex:Head_of_Finance >> ex:confidence 0.992 ; ex:validFrom "2026-03-02" ; ex:source ex:email_01:182-192:14941e .
+ex:Priya_Sharma ex:worksAt ex:Docfyn .
+<< ex:Priya_Sharma ex:worksAt ex:Docfyn >> ex:confidence 0.979 ; ex:validFrom "2026-03-01" ; ex:source ex:email_01:10-22:cf9ae1 .
+ex:Amit_Rao ex:confirmed ex:OT_schedule .
+<< ex:Amit_Rao ex:confirmed ex:OT_schedule >> ex:confidence 0.928 ; ex:validFrom "2026-11-12" ; ex:source ex:email_02:94-100:3528ce .
+ex:OT_schedule ex:scheduledFor ex:20_Nov .
+<< ex:OT_schedule ex:scheduledFor ex:20_Nov >> ex:confidence 0.931 ; ex:validFrom "2026-11-12" ; ex:source ex:email_02:115-126:00048c .
+ex:OT_schedule_review ex:scheduledFor ex:20_Nov .
+<< ex:OT_schedule_review ex:scheduledFor ex:20_Nov >> ex:confidence 0.992 ; ex:validFrom "2026-11-12" ; ex:source ex:email_02:162-180:80d562 .
+ex:Accounts ex:sentTo ex:Priya_Sharma .
+<< ex:Accounts ex:sentTo ex:Priya_Sharma >> ex:confidence 1.000 ; ex:validFrom "2026-11-05" ; ex:source ex:email_03:hdr:priya sharma .
+ex:Rao ex:worksAt ex:Docfyn .
+<< ex:Rao ex:worksAt ex:Docfyn >> ex:confidence 0.820 ; ex:validFrom "2026-11-05" ; ex:source ex:email_03:0-3:972925 .
+ex:invoice ex:sentTo ex:Docfyn .
+<< ex:invoice ex:sentTo ex:Docfyn >> ex:confidence 0.750 ; ex:validFrom "2026-11-04" ; ex:source ex:email_03:13-20:baeba7 .
+ex:Priya_Sharma ex:worksAt ex:Acme_Digital .
+<< ex:Priya_Sharma ex:worksAt ex:Acme_Digital >> ex:confidence 0.983 ; ex:validFrom "2026-11-01" ; ex:source ex:email_04:0-12:cf9ae1 .
+ex:Heritage_Hospitals ex:locatedIn ex:Hyderabad .
+<< ex:Heritage_Hospitals ex:locatedIn ex:Hyderabad >> ex:confidence 0.932 ; ex:validFrom "2026-11-18" ; ex:source ex:report_01:0-18:336031 .
+ex:Sunita_Rao ex:approved ex:awareness_campaign .
+<< ex:Sunita_Rao ex:approved ex:awareness_campaign >> ex:confidence 0.934 ; ex:validFrom "2026-11-18" ; ex:source ex:report_01:211-221:14941e .
+ex:Sunita_Rao ex:confirmed ex:awareness_campaign .
+<< ex:Sunita_Rao ex:confirmed ex:awareness_campaign >> ex:confidence 0.867 ; ex:validFrom "2026-11-18" ; ex:source ex:report_01:211-221:14941e .
+ex:Heritage_Hospitals ex:approved ex:Google_Ads_budget .
+<< ex:Heritage_Hospitals ex:approved ex:Google_Ads_budget >> ex:confidence 0.956 ; ex:validFrom "2026-11-12" ; ex:source ex:email_02:75-92:6e607c .
+ex:invoice ex:sentTo ex:NABH .
+<< ex:invoice ex:sentTo ex:NABH >> ex:confidence 0.747 ; ex:validFrom "2026-11-14" ; ex:source ex:chat_01:167-171:0f31b9 .

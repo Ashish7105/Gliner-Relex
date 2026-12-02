@@ -1,0 +1,2496 @@
+{
+ "documents": [
+  {
+   "id": "chat_01",
+   "source": "chat",
+   "sender": "Priya Sharma",
+   "ts": "2026-11-14T10:02:00Z",
+   "subject": "",
+   "tables": 0
+  },
+  {
+   "id": "email_01",
+   "source": "email",
+   "sender": "Priya Sharma",
+   "ts": "2026-03-02T09:30:00Z",
+   "subject": "Introduction",
+   "tables": 0
+  },
+  {
+   "id": "email_02",
+   "source": "email",
+   "sender": "Priya Sharma",
+   "ts": "2026-11-12T10:00:00Z",
+   "subject": "Budget and OT schedule",
+   "tables": 0
+  },
+  {
+   "id": "email_03",
+   "source": "email",
+   "sender": "Accounts",
+   "ts": "2026-11-05T15:00:00Z",
+   "subject": "Invoice",
+   "tables": 0
+  },
+  {
+   "id": "email_04",
+   "source": "email",
+   "sender": "Priya Sharma",
+   "ts": "2026-11-16T08:00:00Z",
+   "subject": "Update",
+   "tables": 0
+  },
+  {
+   "id": "report_01",
+   "source": "pdf",
+   "sender": null,
+   "ts": "2026-11-18T01:09:51Z",
+   "subject": "",
+   "tables": 2
+  }
+ ],
+ "mentions": [
+  {
+   "id": "chat_01:hdr:priya sharma",
+   "doc_id": "chat_01",
+   "text": "Priya Sharma",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "speaker of chat_01",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:hdr:amit rao",
+   "doc_id": "chat_01",
+   "text": "Amit Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "speaker of chat_01",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:50-68:336031",
+   "doc_id": "chat_01",
+   "text": "Heritage Hospitals",
+   "span": [
+    50,
+    68
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.7597060799598694,
+   "etype": "organization",
+   "context": "Priya Sharma: Priya Sharma am meeting Amit Rao at Heritage Hospitals on Monday.\nAmit Rao: Great, Priya Sharma can send Amit Rao the invoice. Amit Ra",
+   "entity_id": "ent_4a6967b1",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:167-171:0f31b9",
+   "doc_id": "chat_01",
+   "text": "NABH",
+   "span": [
+    167,
+    171
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.6544349193572998,
+   "etype": "organization",
+   "context": "o: Great, Priya Sharma can send Amit Rao the invoice. Amit Rao will approve the NABH awareness campaign.",
+   "entity_id": "ent_8356db94",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:0-12:cf9ae1",
+   "doc_id": "chat_01",
+   "text": "Priya Sharma",
+   "span": [
+    0,
+    12
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.937367856502533,
+   "etype": "person",
+   "context": "Priya Sharma: Priya Sharma am meeting Amit Rao at Heritage Hospitals on Monday.\nAmit Rao: Gr",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same thread",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:38-46:1b46e0",
+   "doc_id": "chat_01",
+   "text": "Amit Rao",
+   "span": [
+    38,
+    46
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.9776393175125122,
+   "etype": "person",
+   "context": "Priya Sharma: Priya Sharma am meeting Amit Rao at Heritage Hospitals on Monday.\nAmit Rao: Great, Priya Sharma can send Amit Ra",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same thread",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:132-139:baeba7",
+   "doc_id": "chat_01",
+   "text": "invoice",
+   "span": [
+    132,
+    139
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.9771811962127686,
+   "etype": "document",
+   "context": "ritage Hospitals on Monday.\nAmit Rao: Great, Priya Sharma can send Amit Rao the invoice. Amit Rao will approve the NABH awareness campaign.",
+   "entity_id": "ent_472cc9c9",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "chat_01:172-190:880289",
+   "doc_id": "chat_01",
+   "text": "awareness campaign",
+   "span": [
+    172,
+    190
+   ],
+   "chunk_id": "chat_01#0",
+   "ts": "2026-11-14T10:02:00Z",
+   "score": 0.7620084285736084,
+   "etype": "campaign",
+   "context": "eat, Priya Sharma can send Amit Rao the invoice. Amit Rao will approve the NABH awareness campaign.",
+   "entity_id": "ent_71005f1a",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "email_01:hdr:priya sharma",
+   "doc_id": "email_01",
+   "text": "Priya Sharma",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "sender of email_01",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 0.85,
+    "method": "alias+context:",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "email_01:hdr:amit rao",
+   "doc_id": "email_01",
+   "text": "Amit Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_01",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 0.85,
+    "method": "alias+context:",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "email_01:hdr:sunita rao",
+   "doc_id": "email_01",
+   "text": "Sunita Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_01",
+   "entity_id": "ent_fec95780",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:54Z"
+   }
+  },
+  {
+   "id": "email_01:30-36:c37a86",
+   "doc_id": "email_01",
+   "text": "Docfyn",
+   "span": [
+    30,
+    36
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.7309522032737732,
+   "etype": "organization",
+   "context": "Hi Amit,\n\nPriya Sharma joined Docfyn on 1 March 2026 and Priya Sharma will manage the Google Ads campaign for Herita",
+   "entity_id": "ent_1d5ddf36",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:110-128:336031",
+   "doc_id": "email_01",
+   "text": "Heritage Hospitals",
+   "span": [
+    110,
+    128
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.8638462424278259,
+   "etype": "organization",
+   "context": "Docfyn on 1 March 2026 and Priya Sharma will manage the Google Ads campaign for Heritage Hospitals.\nAmit Rao is the cardiologist at Heritage Hospitals. Sunita Rao is the Head of ",
+   "entity_id": "ent_4a6967b1",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:2 shared neighbour(s),profile sim 0.67",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:10-22:cf9ae1",
+   "doc_id": "email_01",
+   "text": "Priya Sharma",
+   "span": [
+    10,
+    22
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.8902693390846252,
+   "etype": "person",
+   "context": "Hi Amit,\n\nPriya Sharma joined Docfyn on 1 March 2026 and Priya Sharma will manage the Google Ads campa",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,same thread,3 shared neighbour(s),profile sim 0.57",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:86-96:faec0a",
+   "doc_id": "email_01",
+   "text": "Google Ads",
+   "span": [
+    86,
+    96
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.7936983108520508,
+   "etype": "campaign",
+   "context": "t,\n\nPriya Sharma joined Docfyn on 1 March 2026 and Priya Sharma will manage the Google Ads campaign for Heritage Hospitals.\nAmit Rao is the cardiologist at Heritage Hospi",
+   "entity_id": "ent_3bb1ccf9",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:130-138:1b46e0",
+   "doc_id": "email_01",
+   "text": "Amit Rao",
+   "span": [
+    130,
+    138
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.9346188306808472,
+   "etype": "person",
+   "context": "26 and Priya Sharma will manage the Google Ads campaign for Heritage Hospitals.\nAmit Rao is the cardiologist at Heritage Hospitals. Sunita Rao is the Head of Finance at",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,same thread,2 shared neighbour(s),profile sim 0.50",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:146-158:e9301c",
+   "doc_id": "email_01",
+   "text": "cardiologist",
+   "span": [
+    146,
+    158
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.8676506876945496,
+   "etype": "role",
+   "context": "rma will manage the Google Ads campaign for Heritage Hospitals.\nAmit Rao is the cardiologist at Heritage Hospitals. Sunita Rao is the Head of Finance at Heritage Hospitals.",
+   "entity_id": "ent_7b30ede3",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:182-192:14941e",
+   "doc_id": "email_01",
+   "text": "Sunita Rao",
+   "span": [
+    182,
+    192
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.9371482729911804,
+   "etype": "person",
+   "context": "ign for Heritage Hospitals.\nAmit Rao is the cardiologist at Heritage Hospitals. Sunita Rao is the Head of Finance at Heritage Hospitals.",
+   "entity_id": "ent_fec95780",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same thread,1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_01:200-215:84cafb",
+   "doc_id": "email_01",
+   "text": "Head of Finance",
+   "span": [
+    200,
+    215
+   ],
+   "chunk_id": "email_01#0",
+   "ts": "2026-03-02T09:30:00Z",
+   "score": 0.9629010558128357,
+   "etype": "role",
+   "context": "ospitals.\nAmit Rao is the cardiologist at Heritage Hospitals. Sunita Rao is the Head of Finance at Heritage Hospitals.",
+   "entity_id": "ent_1646f3cb",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_02:hdr:priya sharma",
+   "doc_id": "email_02",
+   "text": "Priya Sharma",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "sender of email_02",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_02:hdr:amit rao",
+   "doc_id": "email_02",
+   "text": "Amit Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_02",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email,1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_02:hdr:sunita rao",
+   "doc_id": "email_02",
+   "text": "Sunita Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_02",
+   "entity_id": "ent_fec95780",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email,1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:55Z"
+   }
+  },
+  {
+   "id": "email_02:11-17:c37a86",
+   "doc_id": "email_02",
+   "text": "Docfyn",
+   "span": [
+    11,
+    17
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.875650942325592,
+   "etype": "organization",
+   "context": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.\nDr ",
+   "entity_id": "ent_1d5ddf36",
+   "resolve": {
+    "confidence": 0.95,
+    "method": "alias+context:1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:43-61:336031",
+   "doc_id": "email_02",
+   "text": "Heritage Hospitals",
+   "span": [
+    43,
+    61
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.9867679476737976,
+   "etype": "organization",
+   "context": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.\nDr Rao confirmed the OT schedule for the cardio",
+   "entity_id": "ent_4a6967b1",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:3 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:0-5:7694b1",
+   "doc_id": "email_02",
+   "text": "Priya",
+   "span": [
+    0,
+    5
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.9603959321975708,
+   "etype": "person",
+   "context": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,same thread,4 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:75-92:6e607c",
+   "doc_id": "email_02",
+   "text": "Google Ads budget",
+   "span": [
+    75,
+    92
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.6116595268249512,
+   "etype": "budget",
+   "context": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.\nDr Rao confirmed the OT schedule for the cardiology department. The OT schedul",
+   "entity_id": "ent_d7948c42",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:94-100:3528ce",
+   "doc_id": "email_02",
+   "text": "Dr Rao",
+   "span": [
+    94,
+    100
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.9532718062400818,
+   "etype": "person",
+   "context": "fyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.\nDr Rao confirmed the OT schedule for the cardiology department. The OT schedule review",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,role words match,same thread,2 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:115-126:00048c",
+   "doc_id": "email_02",
+   "text": "OT schedule",
+   "span": [
+    115,
+    126
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.6683660745620728,
+   "etype": "event",
+   "context": "ov that Heritage Hospitals approved the Google Ads budget.\nDr Rao confirmed the OT schedule for the cardiology department. The OT schedule review is scheduled for 20 Nov.",
+   "entity_id": "ent_b80df66b",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:162-180:80d562",
+   "doc_id": "email_02",
+   "text": "OT schedule review",
+   "span": [
+    162,
+    180
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.6908936500549316,
+   "etype": "event",
+   "context": "Ads budget.\nDr Rao confirmed the OT schedule for the cardiology department. The OT schedule review is scheduled for 20 Nov.",
+   "entity_id": "ent_7a75d719",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_02:198-204:c09e88",
+   "doc_id": "email_02",
+   "text": "20 Nov",
+   "span": [
+    198,
+    204
+   ],
+   "chunk_id": "email_02#0",
+   "ts": "2026-11-12T10:00:00Z",
+   "score": 0.9598685503005981,
+   "etype": "date",
+   "context": "schedule for the cardiology department. The OT schedule review is scheduled for 20 Nov.",
+   "entity_id": "ent_ec6e5f87",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_03:hdr:accounts",
+   "doc_id": "email_03",
+   "text": "Accounts",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-05T15:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "sender of email_03",
+   "entity_id": "ent_cfc165f5",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_03:hdr:priya sharma",
+   "doc_id": "email_03",
+   "text": "Priya Sharma",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-05T15:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_03",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_03:24-30:c37a86",
+   "doc_id": "email_03",
+   "text": "Docfyn",
+   "span": [
+    24,
+    30
+   ],
+   "chunk_id": "email_03#0",
+   "ts": "2026-11-05T15:00:00Z",
+   "score": 0.934731125831604,
+   "etype": "organization",
+   "context": "Rao sent the invoice to Docfyn yesterday.",
+   "entity_id": "ent_1d5ddf36",
+   "resolve": {
+    "confidence": 0.95,
+    "method": "alias+context:1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_03:0-3:972925",
+   "doc_id": "email_03",
+   "text": "Rao",
+   "span": [
+    0,
+    3
+   ],
+   "chunk_id": "email_03#0",
+   "ts": "2026-11-05T15:00:00Z",
+   "score": 0.9831190705299377,
+   "etype": "person",
+   "context": "Rao sent the invoice to Docfyn yesterday.",
+   "entity_id": "ent_629b3c77",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:low_score",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_03:13-20:baeba7",
+   "doc_id": "email_03",
+   "text": "invoice",
+   "span": [
+    13,
+    20
+   ],
+   "chunk_id": "email_03#0",
+   "ts": "2026-11-05T15:00:00Z",
+   "score": 0.9730481505393982,
+   "etype": "document",
+   "context": "Rao sent the invoice to Docfyn yesterday.",
+   "entity_id": "ent_472cc9c9",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:1 shared neighbour(s),profile sim 0.55",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:hdr:priya sharma",
+   "doc_id": "email_04",
+   "text": "Priya Sharma",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "sender of email_04",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:hdr:amit rao",
+   "doc_id": "email_04",
+   "text": "Amit Rao",
+   "span": [
+    -1,
+    -1
+   ],
+   "chunk_id": "header",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 1.0,
+   "etype": "person",
+   "context": "recipient of email_04",
+   "entity_id": "ent_19c00c4f",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same email,1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:20-32:5b52e8",
+   "doc_id": "email_04",
+   "text": "Acme Digital",
+   "span": [
+    20,
+    32
+   ],
+   "chunk_id": "email_04#0",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 0.9676227569580078,
+   "etype": "organization",
+   "context": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 October 2026.",
+   "entity_id": "ent_45dd7c9c",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:74-80:c37a86",
+   "doc_id": "email_04",
+   "text": "Docfyn",
+   "span": [
+    74,
+    80
+   ],
+   "chunk_id": "email_04#0",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 0.9634813070297241,
+   "etype": "organization",
+   "context": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 October 2026.",
+   "entity_id": "ent_1d5ddf36",
+   "resolve": {
+    "confidence": 0.95,
+    "method": "alias+context:1 shared neighbour(s)",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:0-12:cf9ae1",
+   "doc_id": "email_04",
+   "text": "Priya Sharma",
+   "span": [
+    0,
+    12
+   ],
+   "chunk_id": "email_04#0",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 0.9798881411552429,
+   "etype": "person",
+   "context": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 Octob",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,same thread,2 shared neighbour(s),profile sim 0.51",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "email_04:56-68:cf9ae1",
+   "doc_id": "email_04",
+   "text": "Priya Sharma",
+   "span": [
+    56,
+    68
+   ],
+   "chunk_id": "email_04#0",
+   "ts": "2026-11-16T08:00:00Z",
+   "score": 0.5829574465751648,
+   "etype": "person",
+   "context": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 October 2026.",
+   "entity_id": "ent_4d219de2",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,same thread,2 shared neighbour(s),profile sim 0.51",
+    "ts": "2026-11-17T20:19:56Z"
+   }
+  },
+  {
+   "id": "report_01:0-18:336031",
+   "doc_id": "report_01",
+   "text": "Heritage Hospitals",
+   "span": [
+    0,
+    18
+   ],
+   "chunk_id": "report_01#0",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9838818311691284,
+   "etype": "organization",
+   "context": "Heritage Hospitals is located in Hyderabad. Sunita Rao manages the finance team at Heritage Hospit",
+   "entity_id": "ent_4a6967b1",
+   "resolve": {
+    "confidence": 0.986,
+    "method": "alias+context:profile sim 0.68",
+    "ts": "2026-11-17T20:19:59Z"
+   }
+  },
+  {
+   "id": "report_01:33-42:4bc9f4",
+   "doc_id": "report_01",
+   "text": "Hyderabad",
+   "span": [
+    33,
+    42
+   ],
+   "chunk_id": "report_01#0",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9932875037193298,
+   "etype": "location",
+   "context": "Heritage Hospitals is located in Hyderabad. Sunita Rao manages the finance team at Heritage Hospitals.",
+   "entity_id": "ent_b8f2a1b2",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:59Z"
+   }
+  },
+  {
+   "id": "report_01:44-54:14941e",
+   "doc_id": "report_01",
+   "text": "Sunita Rao",
+   "span": [
+    44,
+    54
+   ],
+   "chunk_id": "report_01#0",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.994017481803894,
+   "etype": "person",
+   "context": "Heritage Hospitals is located in Hyderabad. Sunita Rao manages the finance team at Heritage Hospitals.",
+   "entity_id": "ent_fec95780",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,role words match,1 shared neighbour(s),profile sim 0.67",
+    "ts": "2026-11-17T20:19:59Z"
+   }
+  },
+  {
+   "id": "report_01:67-79:b8d0fd",
+   "doc_id": "report_01",
+   "text": "finance team",
+   "span": [
+    67,
+    79
+   ],
+   "chunk_id": "report_01#0",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.7552817463874817,
+   "etype": "role",
+   "context": "Heritage Hospitals is located in Hyderabad. Sunita Rao manages the finance team at Heritage Hospitals.",
+   "entity_id": "ent_2aefd6e2",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:19:59Z"
+   }
+  },
+  {
+   "id": "report_01:104-110:c37a86",
+   "doc_id": "report_01",
+   "text": "Docfyn",
+   "span": [
+    104,
+    110
+   ],
+   "chunk_id": "report_01#1",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.7947680354118347,
+   "etype": "organization",
+   "context": "Docfyn manages the Google Ads campaign for Heritage Hospitals. The NABH awareness camp",
+   "entity_id": "ent_1d5ddf36",
+   "resolve": {
+    "confidence": 0.85,
+    "method": "alias+context:",
+    "ts": "2026-11-17T20:20:01Z"
+   }
+  },
+  {
+   "id": "report_01:147-165:336031",
+   "doc_id": "report_01",
+   "text": "Heritage Hospitals",
+   "span": [
+    147,
+    165
+   ],
+   "chunk_id": "report_01#1",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9689757227897644,
+   "etype": "organization",
+   "context": "Docfyn manages the Google Ads campaign for Heritage Hospitals. The NABH awareness campaign was approved by Sunita Rao.",
+   "entity_id": "ent_4a6967b1",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:2 shared neighbour(s),profile sim 0.51",
+    "ts": "2026-11-17T20:20:01Z"
+   }
+  },
+  {
+   "id": "report_01:123-133:faec0a",
+   "doc_id": "report_01",
+   "text": "Google Ads",
+   "span": [
+    123,
+    133
+   ],
+   "chunk_id": "report_01#1",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9265220165252686,
+   "etype": "product",
+   "context": "Docfyn manages the Google Ads campaign for Heritage Hospitals. The NABH awareness campaign was approved by Su",
+   "entity_id": "ent_09c41989",
+   "resolve": {
+    "confidence": 0.5,
+    "method": "new_entity:no_candidate",
+    "ts": "2026-11-17T20:20:01Z"
+   }
+  },
+  {
+   "id": "report_01:171-194:803507",
+   "doc_id": "report_01",
+   "text": "NABH awareness campaign",
+   "span": [
+    171,
+    194
+   ],
+   "chunk_id": "report_01#1",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9266313314437866,
+   "etype": "campaign",
+   "context": "Docfyn manages the Google Ads campaign for Heritage Hospitals. The NABH awareness campaign was approved by Sunita Rao.",
+   "entity_id": "ent_71005f1a",
+   "resolve": {
+    "confidence": 0.685,
+    "method": "alias+context:",
+    "ts": "2026-11-17T20:20:01Z"
+   }
+  },
+  {
+   "id": "report_01:211-221:14941e",
+   "doc_id": "report_01",
+   "text": "Sunita Rao",
+   "span": [
+    211,
+    221
+   ],
+   "chunk_id": "report_01#1",
+   "ts": "2026-11-18T01:09:51Z",
+   "score": 0.9681534171104431,
+   "etype": "person",
+   "context": "ds campaign for Heritage Hospitals. The NABH awareness campaign was approved by Sunita Rao.",
+   "entity_id": "ent_fec95780",
+   "resolve": {
+    "confidence": 1.0,
+    "method": "alias+context:same organization,2 shared neighbour(s)",
+    "ts": "2026-11-17T20:20:01Z"
+   }
+  }
+ ],
+ "entities": [
+  {
+   "id": "ent_4d219de2",
+   "type": "person",
+   "name": "Priya Sharma",
+   "given": "priya",
+   "family": "sharma",
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [
+    "priya@docfyn.com"
+   ],
+   "status": "active",
+   "summary": "Priya Sharma (person). Works at Acme Digital. Facts: sent to Amit Rao; sent to Sunita Rao; Accounts sent to it; manages Google Ads; invoice sent to it. Appears in 5 document(s).",
+   "summary_version": 5,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_19c00c4f",
+   "type": "person",
+   "name": "Amit Rao",
+   "given": "amit",
+   "family": "rao",
+   "title": "dr",
+   "role": "cardiologist",
+   "org": null,
+   "emails": [
+    "amit.rao@heritagehospitals.in"
+   ],
+   "status": "active",
+   "summary": "Amit Rao (person). Cardiologist at Heritage Hospitals. Facts: Priya Sharma sent to it; invoice sent to it; confirmed OT schedule; approved awareness campaign. Appears in 4 document(s).",
+   "summary_version": 4,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_4a6967b1",
+   "type": "organization",
+   "name": "Heritage Hospitals",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Heritage Hospitals (organization). Facts: Sunita Rao works at it; approved Google Ads budget; located in Hyderabad; Amit Rao works at it. Appears in 4 document(s).",
+   "summary_version": 4,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_8356db94",
+   "type": "organization",
+   "name": "NABH",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "NABH (organization). Facts: invoice sent to it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_472cc9c9",
+   "type": "document",
+   "name": "invoice",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "invoice (document). Facts: sent to Amit Rao; sent to Priya Sharma; sent to Docfyn; sent to NABH. Appears in 2 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_71005f1a",
+   "type": "campaign",
+   "name": "awareness campaign",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "awareness campaign (campaign). Facts: Sunita Rao approved it; Amit Rao approved it; Sunita Rao confirmed it. Appears in 2 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_fec95780",
+   "type": "person",
+   "name": "Sunita Rao",
+   "given": "sunita",
+   "family": "rao",
+   "title": null,
+   "role": "Head of Finance",
+   "org": null,
+   "emails": [
+    "sunita.rao@heritagehospitals.in"
+   ],
+   "status": "active",
+   "summary": "Sunita Rao (person). Head of finance at Heritage Hospitals. Facts: Priya Sharma sent to it; approved awareness campaign; confirmed awareness campaign. Appears in 3 document(s).",
+   "summary_version": 4,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_1d5ddf36",
+   "type": "organization",
+   "name": "Docfyn",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Docfyn (organization). Facts: Rao works at it; invoice sent to it. Appears in 5 document(s).",
+   "summary_version": 4,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_3bb1ccf9",
+   "type": "campaign",
+   "name": "Google Ads",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Google Ads (campaign). Facts: Priya Sharma manages it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_7b30ede3",
+   "type": "role",
+   "name": "cardiologist",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "cardiologist (role). Facts: Amit Rao has role it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_1646f3cb",
+   "type": "role",
+   "name": "Head of Finance",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Head of Finance (role). Facts: Sunita Rao has role it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_d7948c42",
+   "type": "budget",
+   "name": "Google Ads budget",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Google Ads budget (budget). Facts: Heritage Hospitals approved it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_b80df66b",
+   "type": "event",
+   "name": "OT schedule",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "OT schedule (event). Facts: scheduled for 20 Nov; Amit Rao confirmed it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_7a75d719",
+   "type": "event",
+   "name": "OT schedule review",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "OT schedule review (event). Facts: scheduled for 20 Nov. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_ec6e5f87",
+   "type": "date",
+   "name": "20 Nov",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "20 Nov (date). Facts: OT schedule review scheduled for it; OT schedule scheduled for it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_cfc165f5",
+   "type": "person",
+   "name": "Accounts",
+   "given": "accounts",
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [
+    "accounts@heritagehospitals.in"
+   ],
+   "status": "active",
+   "summary": "Accounts (person). Facts: sent to Priya Sharma. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_629b3c77",
+   "type": "person",
+   "name": "Rao",
+   "given": "rao",
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Rao (person). Works at Docfyn. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_45dd7c9c",
+   "type": "organization",
+   "name": "Acme Digital",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Acme Digital (organization). Facts: Priya Sharma works at it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_b8f2a1b2",
+   "type": "location",
+   "name": "Hyderabad",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Hyderabad (location). Facts: Heritage Hospitals located in it. Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:59Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_2aefd6e2",
+   "type": "role",
+   "name": "finance team",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "finance team (role). Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:19:59Z",
+   "merged_into": null
+  },
+  {
+   "id": "ent_09c41989",
+   "type": "product",
+   "name": "Google Ads",
+   "given": null,
+   "family": null,
+   "title": null,
+   "role": null,
+   "org": null,
+   "emails": [],
+   "status": "active",
+   "summary": "Google Ads (product). Appears in 1 document(s).",
+   "summary_version": 3,
+   "summary_updated_at": "2026-11-17T20:20:02Z",
+   "pending_changes": 0,
+   "isolated_ok": false,
+   "last_checked_at": null,
+   "created_at": "2026-11-17T20:20:01Z",
+   "merged_into": null
+  }
+ ],
+ "aliases": [
+  {
+   "norm": "priya sharma",
+   "entity_id": "ent_4d219de2",
+   "kind": "full"
+  },
+  {
+   "norm": "priya",
+   "entity_id": "ent_4d219de2",
+   "kind": "given"
+  },
+  {
+   "norm": "sharma",
+   "entity_id": "ent_4d219de2",
+   "kind": "family"
+  },
+  {
+   "norm": "amit rao",
+   "entity_id": "ent_19c00c4f",
+   "kind": "full"
+  },
+  {
+   "norm": "amit",
+   "entity_id": "ent_19c00c4f",
+   "kind": "given"
+  },
+  {
+   "norm": "rao",
+   "entity_id": "ent_19c00c4f",
+   "kind": "family"
+  },
+  {
+   "norm": "rao",
+   "entity_id": "ent_fec95780",
+   "kind": "family"
+  },
+  {
+   "norm": "rao",
+   "entity_id": "ent_629b3c77",
+   "kind": "given"
+  },
+  {
+   "norm": "heritage hospitals",
+   "entity_id": "ent_4a6967b1",
+   "kind": "full"
+  },
+  {
+   "norm": "nabh",
+   "entity_id": "ent_8356db94",
+   "kind": "full"
+  },
+  {
+   "norm": "invoice",
+   "entity_id": "ent_472cc9c9",
+   "kind": "full"
+  },
+  {
+   "norm": "awareness campaign",
+   "entity_id": "ent_71005f1a",
+   "kind": "full"
+  },
+  {
+   "norm": "sunita rao",
+   "entity_id": "ent_fec95780",
+   "kind": "full"
+  },
+  {
+   "norm": "sunita",
+   "entity_id": "ent_fec95780",
+   "kind": "given"
+  },
+  {
+   "norm": "docfyn",
+   "entity_id": "ent_1d5ddf36",
+   "kind": "full"
+  },
+  {
+   "norm": "google ads",
+   "entity_id": "ent_3bb1ccf9",
+   "kind": "full"
+  },
+  {
+   "norm": "google ads",
+   "entity_id": "ent_09c41989",
+   "kind": "full"
+  },
+  {
+   "norm": "cardiologist",
+   "entity_id": "ent_7b30ede3",
+   "kind": "full"
+  },
+  {
+   "norm": "head of finance",
+   "entity_id": "ent_1646f3cb",
+   "kind": "full"
+  },
+  {
+   "norm": "google ads budget",
+   "entity_id": "ent_d7948c42",
+   "kind": "full"
+  },
+  {
+   "norm": "dr rao",
+   "entity_id": "ent_19c00c4f",
+   "kind": "family"
+  },
+  {
+   "norm": "ot schedule",
+   "entity_id": "ent_b80df66b",
+   "kind": "full"
+  },
+  {
+   "norm": "ot schedule review",
+   "entity_id": "ent_7a75d719",
+   "kind": "full"
+  },
+  {
+   "norm": "20 nov",
+   "entity_id": "ent_ec6e5f87",
+   "kind": "full"
+  },
+  {
+   "norm": "accounts",
+   "entity_id": "ent_cfc165f5",
+   "kind": "given"
+  },
+  {
+   "norm": "acme digital",
+   "entity_id": "ent_45dd7c9c",
+   "kind": "full"
+  },
+  {
+   "norm": "hyderabad",
+   "entity_id": "ent_b8f2a1b2",
+   "kind": "full"
+  },
+  {
+   "norm": "finance team",
+   "entity_id": "ent_2aefd6e2",
+   "kind": "full"
+  },
+  {
+   "norm": "nabh awareness campaign",
+   "entity_id": "ent_71005f1a",
+   "kind": "full"
+  }
+ ],
+ "rels": [
+  {
+   "id": 1,
+   "head": "ent_4d219de2",
+   "tail": "ent_4a6967b1",
+   "type": "works at",
+   "status": "quarantined",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:20:02Z",
+   "confidence": 0.9574523568153381,
+   "sources": [
+    "chat_01:0-12:cf9ae1"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Priya Sharma: Priya Sharma am meeting Amit Rao at Heritage Hospitals on Monday."
+  },
+  {
+   "id": 2,
+   "head": "ent_19c00c4f",
+   "tail": "ent_4a6967b1",
+   "type": "works at",
+   "status": "active",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:55Z",
+   "confidence": 0.8956457376480103,
+   "sources": [
+    "chat_01:38-46:1b46e0",
+    "email_01:130-138:1b46e0"
+   ],
+   "evidence_count": 2,
+   "extractor": "gliner",
+   "support": "Priya Sharma: Priya Sharma am meeting Amit Rao at Heritage Hospitals on Monday."
+  },
+  {
+   "id": 3,
+   "head": "ent_19c00c4f",
+   "tail": "ent_71005f1a",
+   "type": "approved",
+   "status": "active",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:54Z",
+   "confidence": 0.8760092854499817,
+   "sources": [
+    "chat_01:38-46:1b46e0"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner"
+  },
+  {
+   "id": 4,
+   "head": "ent_472cc9c9",
+   "tail": "ent_4d219de2",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:54Z",
+   "confidence": 0.8318310976028442,
+   "sources": [
+    "chat_01:132-139:baeba7"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner"
+  },
+  {
+   "id": 5,
+   "head": "ent_472cc9c9",
+   "tail": "ent_19c00c4f",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:54Z",
+   "confidence": 0.9521253705024719,
+   "sources": [
+    "chat_01:132-139:baeba7"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner"
+  },
+  {
+   "id": 6,
+   "head": "ent_4d219de2",
+   "tail": "ent_19c00c4f",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-03-02",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 1.0,
+   "sources": [
+    "email_01:hdr:amit rao",
+    "email_02:hdr:amit rao",
+    "email_04:hdr:amit rao"
+   ],
+   "evidence_count": 3,
+   "extractor": "header"
+  },
+  {
+   "id": 7,
+   "head": "ent_4d219de2",
+   "tail": "ent_fec95780",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-03-02",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:54Z",
+   "updated_at": "2026-11-17T20:19:55Z",
+   "confidence": 1.0,
+   "sources": [
+    "email_01:hdr:sunita rao",
+    "email_02:hdr:sunita rao"
+   ],
+   "evidence_count": 2,
+   "extractor": "header"
+  },
+  {
+   "id": 8,
+   "head": "ent_4d219de2",
+   "tail": "ent_3bb1ccf9",
+   "type": "manages",
+   "status": "active",
+   "valid_from": "2026-03-01",
+   "valid_from_basis": "stated",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "updated_at": "2026-11-17T20:19:55Z",
+   "confidence": 0.9602709412574768,
+   "sources": [
+    "email_01:10-22:cf9ae1"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Priya Sharma joined Docfyn on 1 March 2026 and Priya Sharma will manage the Google Ads campaign for Heritage Hospitals."
+  },
+  {
+   "id": 9,
+   "head": "ent_19c00c4f",
+   "tail": "ent_7b30ede3",
+   "type": "has role",
+   "status": "active",
+   "valid_from": "2026-03-02",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "updated_at": "2026-11-17T20:19:55Z",
+   "confidence": 0.9583402276039124,
+   "sources": [
+    "email_01:130-138:1b46e0"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Amit Rao is the cardiologist at Heritage Hospitals."
+  },
+  {
+   "id": 10,
+   "head": "ent_fec95780",
+   "tail": "ent_4a6967b1",
+   "type": "works at",
+   "status": "active",
+   "valid_from": "2026-03-02",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "updated_at": "2026-11-17T20:19:59Z",
+   "confidence": 0.9612124562263489,
+   "sources": [
+    "email_01:182-192:14941e",
+    "report_01:44-54:14941e"
+   ],
+   "evidence_count": 2,
+   "extractor": "gliner"
+  },
+  {
+   "id": 11,
+   "head": "ent_fec95780",
+   "tail": "ent_1646f3cb",
+   "type": "has role",
+   "status": "active",
+   "valid_from": "2026-03-02",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:55Z",
+   "updated_at": "2026-11-17T20:19:55Z",
+   "confidence": 0.9920810461044312,
+   "sources": [
+    "email_01:182-192:14941e"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Sunita Rao is the Head of Finance at Heritage Hospitals."
+  },
+  {
+   "id": 12,
+   "head": "ent_4d219de2",
+   "tail": "ent_1d5ddf36",
+   "type": "works at",
+   "status": "active",
+   "valid_from": "2026-03-01",
+   "valid_from_basis": "stated",
+   "valid_from_precision": "day",
+   "valid_till": "2026-10-31",
+   "created_at": "2026-11-17T20:19:55Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9787651896476746,
+   "sources": [
+    "email_01:10-22:cf9ae1",
+    "email_02:0-5:7694b1",
+    "email_04:0-12:cf9ae1",
+    "email_04:56-68:cf9ae1"
+   ],
+   "evidence_count": 4,
+   "extractor": "rule",
+   "support": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 October 2026.",
+   "ended_by": "email_04:0-12:cf9ae1"
+  },
+  {
+   "id": 13,
+   "head": "ent_4a6967b1",
+   "tail": "ent_d7948c42",
+   "type": "approved",
+   "status": "quarantined",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "resolved",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9452845454216003,
+   "sources": [
+    "email_02:43-61:336031"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget."
+  },
+  {
+   "id": 14,
+   "head": "ent_4a6967b1",
+   "tail": "ent_d7948c42",
+   "type": "rejected",
+   "status": "quarantined",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "resolved",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.7806516885757446,
+   "sources": [
+    "email_02:43-61:336031"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget."
+  },
+  {
+   "id": 15,
+   "head": "ent_19c00c4f",
+   "tail": "ent_b80df66b",
+   "type": "confirmed",
+   "status": "active",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9283974170684814,
+   "sources": [
+    "email_02:94-100:3528ce"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Dr Rao confirmed the OT schedule for the cardiology department."
+  },
+  {
+   "id": 16,
+   "head": "ent_b80df66b",
+   "tail": "ent_ec6e5f87",
+   "type": "scheduled for",
+   "status": "active",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9308840036392212,
+   "sources": [
+    "email_02:115-126:00048c"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner"
+  },
+  {
+   "id": 17,
+   "head": "ent_7a75d719",
+   "tail": "ent_ec6e5f87",
+   "type": "scheduled for",
+   "status": "active",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9916788935661316,
+   "sources": [
+    "email_02:162-180:80d562"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "The OT schedule review is scheduled for 20 Nov."
+  },
+  {
+   "id": 18,
+   "head": "ent_cfc165f5",
+   "tail": "ent_4d219de2",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-11-05",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 1.0,
+   "sources": [
+    "email_03:hdr:priya sharma"
+   ],
+   "evidence_count": 1,
+   "extractor": "header"
+  },
+  {
+   "id": 19,
+   "head": "ent_629b3c77",
+   "tail": "ent_1d5ddf36",
+   "type": "works at",
+   "status": "active",
+   "valid_from": "2026-11-05",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.8204635977745056,
+   "sources": [
+    "email_03:0-3:972925"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Rao sent the invoice to Docfyn yesterday."
+  },
+  {
+   "id": 20,
+   "head": "ent_472cc9c9",
+   "tail": "ent_1d5ddf36",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-11-04",
+   "valid_from_basis": "resolved",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.7502340078353882,
+   "sources": [
+    "email_03:13-20:baeba7"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Rao sent the invoice to Docfyn yesterday."
+  },
+  {
+   "id": 21,
+   "head": "ent_4d219de2",
+   "tail": "ent_45dd7c9c",
+   "type": "works at",
+   "status": "active",
+   "valid_from": "2026-11-01",
+   "valid_from_basis": "stated",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:56Z",
+   "updated_at": "2026-11-17T20:19:56Z",
+   "confidence": 0.9831981062889099,
+   "sources": [
+    "email_04:0-12:cf9ae1",
+    "email_04:56-68:cf9ae1"
+   ],
+   "evidence_count": 2,
+   "extractor": "gliner",
+   "support": "Priya Sharma joined Acme Digital on 1 November 2026 and Priya Sharma left Docfyn on 31 October 2026."
+  },
+  {
+   "id": 22,
+   "head": "ent_4a6967b1",
+   "tail": "ent_b8f2a1b2",
+   "type": "located in",
+   "status": "active",
+   "valid_from": "2026-11-18",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:59Z",
+   "updated_at": "2026-11-17T20:19:59Z",
+   "confidence": 0.932220458984375,
+   "sources": [
+    "report_01:0-18:336031"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "Heritage Hospitals is located in Hyderabad."
+  },
+  {
+   "id": 23,
+   "head": "ent_fec95780",
+   "tail": "ent_2aefd6e2",
+   "type": "manages",
+   "status": "retracted",
+   "valid_from": "2026-11-18",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:19:59Z",
+   "updated_at": "2026-11-17T20:20:02Z",
+   "confidence": 1.0,
+   "sources": [
+    "report_01:44-54:14941e"
+   ],
+   "evidence_count": 1,
+   "extractor": "llm",
+   "support": "Sunita Rao manages the finance team at Heritage Hospitals.",
+   "retracted_reason": "head/tail type violates label store constraints"
+  },
+  {
+   "id": 24,
+   "head": "ent_fec95780",
+   "tail": "ent_71005f1a",
+   "type": "approved",
+   "status": "active",
+   "valid_from": "2026-11-18",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:20:01Z",
+   "updated_at": "2026-11-17T20:20:01Z",
+   "confidence": 0.9344869256019592,
+   "sources": [
+    "report_01:211-221:14941e"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "The NABH awareness campaign was approved by Sunita Rao."
+  },
+  {
+   "id": 25,
+   "head": "ent_fec95780",
+   "tail": "ent_71005f1a",
+   "type": "confirmed",
+   "status": "active",
+   "valid_from": "2026-11-18",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:20:01Z",
+   "updated_at": "2026-11-17T20:20:01Z",
+   "confidence": 0.8665868043899536,
+   "sources": [
+    "report_01:211-221:14941e"
+   ],
+   "evidence_count": 1,
+   "extractor": "gliner",
+   "support": "The NABH awareness campaign was approved by Sunita Rao."
+  },
+  {
+   "id": 26,
+   "head": "ent_1d5ddf36",
+   "tail": "ent_09c41989",
+   "type": "manages",
+   "status": "retracted",
+   "valid_from": "2026-11-18",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:20:01Z",
+   "updated_at": "2026-11-17T20:20:02Z",
+   "confidence": 1.0,
+   "sources": [
+    "report_01:104-110:c37a86"
+   ],
+   "evidence_count": 1,
+   "extractor": "llm",
+   "support": "Docfyn manages the Google Ads campaign for Heritage Hospitals.",
+   "retracted_reason": "head/tail type violates label store constraints"
+  },
+  {
+   "id": 27,
+   "head": "ent_4a6967b1",
+   "tail": "ent_d7948c42",
+   "type": "approved",
+   "status": "active",
+   "valid_from": "2026-11-12",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:20:02Z",
+   "updated_at": "2026-11-17T20:20:02Z",
+   "confidence": 0.9561268091201782,
+   "sources": [
+    "email_02:75-92:6e607c"
+   ],
+   "evidence_count": 1,
+   "extractor": "repair"
+  },
+  {
+   "id": 28,
+   "head": "ent_472cc9c9",
+   "tail": "ent_8356db94",
+   "type": "sent to",
+   "status": "active",
+   "valid_from": "2026-11-14",
+   "valid_from_basis": "document_date",
+   "valid_from_precision": "day",
+   "valid_till": null,
+   "created_at": "2026-11-17T20:20:02Z",
+   "updated_at": "2026-11-17T20:20:02Z",
+   "confidence": 0.7471038699150085,
+   "sources": [
+    "chat_01:167-171:0f31b9"
+   ],
+   "evidence_count": 1,
+   "extractor": "repair"
+  }
+ ],
+ "possible_same_as": [],
+ "changesets": [
+  {
+   "id": "cs_cb85a9ef",
+   "action": "quarantine",
+   "actor": "write_time",
+   "reason": "contradicts rejected",
+   "before": {
+    "id": 13,
+    "head": "ent_4a6967b1",
+    "tail": "ent_d7948c42",
+    "type": "approved",
+    "status": "active",
+    "valid_from": "2026-11-12",
+    "valid_from_basis": "resolved",
+    "valid_from_precision": "day",
+    "valid_till": null,
+    "created_at": "2026-11-17T20:19:56Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9452845454216003,
+    "sources": [
+     "email_02:43-61:336031"
+    ],
+    "evidence_count": 1,
+    "extractor": "gliner",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget."
+   },
+   "after": {
+    "id": 13,
+    "head": "ent_4a6967b1",
+    "tail": "ent_d7948c42",
+    "type": "approved",
+    "status": "quarantined",
+    "valid_from": "2026-11-12",
+    "valid_from_basis": "resolved",
+    "valid_from_precision": "day",
+    "valid_till": null,
+    "created_at": "2026-11-17T20:19:56Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9452845454216003,
+    "sources": [
+     "email_02:43-61:336031"
+    ],
+    "evidence_count": 1,
+    "extractor": "gliner",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget."
+   },
+   "confidence": 0.9,
+   "evidence": [
+    "email_02:43-61:336031"
+   ],
+   "created_at": "2026-11-17T20:19:56Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_554e27de",
+   "action": "close_fact",
+   "actor": "write_time",
+   "reason": "functional 'works at' superseded",
+   "before": {
+    "id": 12,
+    "head": "ent_4d219de2",
+    "tail": "ent_1d5ddf36",
+    "type": "works at",
+    "status": "active",
+    "valid_from": "2026-03-01",
+    "valid_from_basis": "stated",
+    "valid_from_precision": "day",
+    "valid_till": null,
+    "created_at": "2026-11-17T20:19:55Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9787651896476746,
+    "sources": [
+     "email_01:10-22:cf9ae1",
+     "email_02:0-5:7694b1"
+    ],
+    "evidence_count": 2,
+    "extractor": "rule",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget."
+   },
+   "after": {
+    "id": 12,
+    "head": "ent_4d219de2",
+    "tail": "ent_1d5ddf36",
+    "type": "works at",
+    "status": "active",
+    "valid_from": "2026-03-01",
+    "valid_from_basis": "stated",
+    "valid_from_precision": "day",
+    "valid_till": "2026-11-01",
+    "created_at": "2026-11-17T20:19:55Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9787651896476746,
+    "sources": [
+     "email_01:10-22:cf9ae1",
+     "email_02:0-5:7694b1"
+    ],
+    "evidence_count": 2,
+    "extractor": "rule",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.",
+    "ended_by": "email_04:0-12:cf9ae1"
+   },
+   "confidence": 0.85,
+   "evidence": [
+    "email_04:0-12:cf9ae1"
+   ],
+   "created_at": "2026-11-17T20:19:56Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_c3208473",
+   "action": "close_fact",
+   "actor": "write_time",
+   "reason": "explicit end date refines closed fact",
+   "before": {
+    "id": 12,
+    "head": "ent_4d219de2",
+    "tail": "ent_1d5ddf36",
+    "type": "works at",
+    "status": "active",
+    "valid_from": "2026-03-01",
+    "valid_from_basis": "stated",
+    "valid_from_precision": "day",
+    "valid_till": "2026-11-01",
+    "created_at": "2026-11-17T20:19:55Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9787651896476746,
+    "sources": [
+     "email_01:10-22:cf9ae1",
+     "email_02:0-5:7694b1",
+     "email_04:0-12:cf9ae1"
+    ],
+    "evidence_count": 3,
+    "extractor": "rule",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.",
+    "ended_by": "email_04:0-12:cf9ae1"
+   },
+   "after": {
+    "id": 12,
+    "head": "ent_4d219de2",
+    "tail": "ent_1d5ddf36",
+    "type": "works at",
+    "status": "active",
+    "valid_from": "2026-03-01",
+    "valid_from_basis": "stated",
+    "valid_from_precision": "day",
+    "valid_till": "2026-10-31",
+    "created_at": "2026-11-17T20:19:55Z",
+    "updated_at": "2026-11-17T20:19:56Z",
+    "confidence": 0.9787651896476746,
+    "sources": [
+     "email_01:10-22:cf9ae1",
+     "email_02:0-5:7694b1",
+     "email_04:0-12:cf9ae1"
+    ],
+    "evidence_count": 3,
+    "extractor": "rule",
+    "support": "Priya from Docfyn confirmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.",
+    "ended_by": "email_04:0-12:cf9ae1"
+   },
+   "confidence": 0.906,
+   "evidence": [
+    "email_04:0-12:cf9ae1"
+   ],
+   "created_at": "2026-11-17T20:19:56Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_8fca09fd",
+   "action": "add_fact",
+   "actor": "healer",
+   "reason": "recovered 'approved' from source window at threshold 0.35",
+   "before": {
+    "args": {
+     "orphan_id": "ent_d7948c42",
+     "score": 0.9561268091201782,
+     "relation": "approved",
+     "other_text": "Heritage Hospitals",
+     "other_type": "organization",
+     "other_span": [
+      43,
+      61
+     ],
+     "orphan_is_head": false,
+     "doc_id": "email_02",
+     "mention_id": "email_02:75-92:6e607c",
+     "support": "rmed on 12 Nov that Heritage Hospitals approved the Google Ads budget.\nDr Rao confirmed t"
+    }
+   },
+   "after": {
+    "risk": "medium",
+    "mode": "auto_medium"
+   },
+   "confidence": 0.956,
+   "evidence": [
+    "email_02:75-92:6e607c"
+   ],
+   "created_at": "2026-11-17T20:20:02Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_3d22abfd",
+   "action": "quarantine",
+   "actor": "human",
+   "reason": "two current values, same date: quarantine the weaker until evidence arrives",
+   "before": {
+    "args": {
+     "edge_ids": [
+      1
+     ]
+    }
+   },
+   "after": {
+    "risk": "high",
+    "mode": "auto_medium"
+   },
+   "confidence": 0.6,
+   "evidence": [
+    "chat_01:0-12:cf9ae1"
+   ],
+   "created_at": "2026-11-17T20:20:02Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_865a687a",
+   "action": "retract_fact",
+   "actor": "human",
+   "reason": "person -[manages]-> role not allowed",
+   "before": {
+    "args": {
+     "edge_id": 23,
+     "reason": "head/tail type violates label store constraints"
+    }
+   },
+   "after": {
+    "risk": "medium",
+    "mode": "auto_medium"
+   },
+   "confidence": 0.7,
+   "evidence": [
+    "report_01:44-54:14941e"
+   ],
+   "created_at": "2026-11-17T20:20:02Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_df265945",
+   "action": "retract_fact",
+   "actor": "human",
+   "reason": "organization -[manages]-> product not allowed",
+   "before": {
+    "args": {
+     "edge_id": 26,
+     "reason": "head/tail type violates label store constraints"
+    }
+   },
+   "after": {
+    "risk": "medium",
+    "mode": "auto_medium"
+   },
+   "confidence": 0.7,
+   "evidence": [
+    "report_01:104-110:c37a86"
+   ],
+   "created_at": "2026-11-17T20:20:02Z",
+   "status": "applied"
+  },
+  {
+   "id": "cs_8a89be0a",
+   "action": "add_fact",
+   "actor": "human",
+   "reason": "recovered 'sent to' from source window at threshold 0.35",
+   "before": {
+    "args": {
+     "orphan_id": "ent_8356db94",
+     "score": 0.7471038699150085,
+     "relation": "sent to",
+     "other_text": "invoice",
+     "other_type": "document",
+     "other_span": [
+      132,
+      139
+     ],
+     "orphan_is_head": false,
+     "doc_id": "chat_01",
+     "mention_id": "chat_01:167-171:0f31b9",
+     "support": "n send Amit Rao the invoice. Amit Rao will approve the NABH awareness campaign."
+    }
+   },
+   "after": {
+    "risk": "medium",
+    "mode": "auto_medium"
+   },
+   "confidence": 0.747,
+   "evidence": [
+    "chat_01:167-171:0f31b9"
+   ],
+   "created_at": "2026-11-17T20:20:02Z",
+   "status": "applied"
+  }
+ ]
+}

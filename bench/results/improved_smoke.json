@@ -1,0 +1,517 @@
+{
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "datasets": {
+  "lme": {
+   "kind": "lme",
+   "groups": 24,
+   "questions": 24,
+   "units": 476,
+   "warm_build_seconds": 166.0,
+   "cold_gliner_seconds": 72.6,
+   "entities": 1600,
+   "rel_edges": 1227,
+   "profile_warm": {
+    "embedding_internal": {
+     "seconds": 8.53,
+     "calls": 715
+    },
+    "entity_resolution": {
+     "seconds": 0.29,
+     "calls": 2713
+    },
+    "label_retrieval": {
+     "seconds": 0.25,
+     "calls": 1382
+    }
+   },
+   "signature": [
+    "6aea3138d3a9639d",
+    "7bd98e080d6516f9",
+    "c4357358b0893b91"
+   ],
+   "retrieval": {
+    "dense[minilm]": {
+     "R@3": 0.5639,
+     "R@5": 0.6194,
+     "R@8": 0.8153,
+     "R@10": 0.9,
+     "n": 24,
+     "score": 0.7247,
+     "by_category": {
+      "knowledge-update": 0.625,
+      "multi-session": 0.725,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.792,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.75
+     }
+    },
+    "bm25[minilm]": {
+     "R@3": 0.5292,
+     "R@5": 0.6542,
+     "R@8": 0.7514,
+     "R@10": 0.8069,
+     "n": 24,
+     "score": 0.6854,
+     "by_category": {
+      "knowledge-update": 0.875,
+      "multi-session": 0.55,
+      "single-session-assistant": 0.75,
+      "single-session-preference": 0.458,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.875
+     }
+    },
+    "hybrid[minilm]": {
+     "R@3": 0.5708,
+     "R@5": 0.7236,
+     "R@8": 0.7861,
+     "R@10": 0.8778,
+     "n": 24,
+     "score": 0.7396,
+     "by_category": {
+      "knowledge-update": 0.75,
+      "multi-session": 0.675,
+      "single-session-assistant": 0.75,
+      "single-session-preference": 0.917,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.625
+     }
+    },
+    "graph[minilm]": {
+     "R@3": 0.5278,
+     "R@5": 0.7028,
+     "R@8": 0.7861,
+     "R@10": 0.8625,
+     "n": 24,
+     "score": 0.7198,
+     "by_category": {
+      "knowledge-update": 0.625,
+      "multi-session": 0.55,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.792,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.75
+     }
+    },
+    "full[minilm]": {
+     "R@3": 0.5847,
+     "R@5": 0.6194,
+     "R@8": 0.8569,
+     "R@10": 0.8986,
+     "n": 24,
+     "score": 0.7399,
+     "by_category": {
+      "knowledge-update": 0.75,
+      "multi-session": 0.85,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.917,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.625
+     }
+    },
+    "dense[jina]": {
+     "R@3": 0.7111,
+     "R@5": 0.7611,
+     "R@8": 0.9,
+     "R@10": 0.9208,
+     "n": 24,
+     "score": 0.8233,
+     "by_category": {
+      "knowledge-update": 0.875,
+      "multi-session": 0.775,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 1.0,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.75
+     }
+    },
+    "bm25[jina]": {
+     "R@3": 0.5292,
+     "R@5": 0.6542,
+     "R@8": 0.7514,
+     "R@10": 0.8069,
+     "n": 24,
+     "score": 0.6854,
+     "by_category": {
+      "knowledge-update": 0.875,
+      "multi-session": 0.55,
+      "single-session-assistant": 0.75,
+      "single-session-preference": 0.458,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.875
+     }
+    },
+    "hybrid[jina]": {
+     "R@3": 0.5708,
+     "R@5": 0.7236,
+     "R@8": 0.8569,
+     "R@10": 0.9542,
+     "n": 24,
+     "score": 0.7764,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.725,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.667,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.75
+     }
+    },
+    "graph[jina]": {
+     "R@3": 0.5778,
+     "R@5": 0.6819,
+     "R@8": 0.8361,
+     "R@10": 0.9208,
+     "n": 24,
+     "score": 0.7542,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.6,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.917,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    },
+    "full[jina]": {
+     "R@3": 0.5847,
+     "R@5": 0.7236,
+     "R@8": 0.9194,
+     "R@10": 0.9417,
+     "n": 24,
+     "score": 0.7924,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.85,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.917,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.75
+     }
+    }
+   },
+   "linking": {
+    "gliner": {
+     "coverage": 0.917,
+     "hit_rate": 0.75,
+     "seed_precision": 0.381,
+     "avg_seeds": 2.62,
+     "ms_per_query_measured": 0.01,
+     "gliner_cold_ms_per_query": 0.0,
+     "full[jina]": {
+      "R@3": 0.5847,
+      "R@5": 0.7236,
+      "R@8": 0.9194,
+      "R@10": 0.9417,
+      "n": 24,
+      "score": 0.7924,
+      "by_category": {
+       "knowledge-update": 1.0,
+       "multi-session": 0.85,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.75
+      }
+     },
+     "graph[jina]": {
+      "R@3": 0.5778,
+      "R@5": 0.6819,
+      "R@8": 0.8361,
+      "R@10": 0.9208,
+      "n": 24,
+      "score": 0.7542,
+      "by_category": {
+       "knowledge-update": 1.0,
+       "multi-session": 0.6,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.5
+      }
+     }
+    },
+    "alias": {
+     "coverage": 0.958,
+     "hit_rate": 0.792,
+     "seed_precision": 0.435,
+     "avg_seeds": 2.58,
+     "ms_per_query_measured": 0.11,
+     "gliner_cold_ms_per_query": 0.0,
+     "full[jina]": {
+      "R@3": 0.6056,
+      "R@5": 0.7319,
+      "R@8": 0.8986,
+      "R@10": 0.9625,
+      "n": 24,
+      "score": 0.7997,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.85,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.75
+      }
+     },
+     "graph[jina]": {
+      "R@3": 0.5986,
+      "R@5": 0.7111,
+      "R@8": 0.8444,
+      "R@10": 0.9,
+      "n": 24,
+      "score": 0.7635,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.775,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.5
+      }
+     }
+    },
+    "alias+gliner": {
+     "coverage": 0.958,
+     "hit_rate": 0.792,
+     "seed_precision": 0.435,
+     "avg_seeds": 2.58,
+     "ms_per_query_measured": 0.12,
+     "gliner_cold_ms_per_query": 0.0,
+     "full[jina]": {
+      "R@3": 0.6056,
+      "R@5": 0.7319,
+      "R@8": 0.8986,
+      "R@10": 0.9625,
+      "n": 24,
+      "score": 0.7997,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.85,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.75
+      }
+     },
+     "graph[jina]": {
+      "R@3": 0.5986,
+      "R@5": 0.7111,
+      "R@8": 0.8444,
+      "R@10": 0.9,
+      "n": 24,
+      "score": 0.7635,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.775,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.5
+      }
+     }
+    },
+    "union": {
+     "coverage": 0.958,
+     "hit_rate": 0.792,
+     "seed_precision": 0.368,
+     "avg_seeds": 3.17,
+     "ms_per_query_measured": 0.41,
+     "gliner_cold_ms_per_query": 0.0,
+     "full[jina]": {
+      "R@3": 0.6056,
+      "R@5": 0.7236,
+      "R@8": 0.8986,
+      "R@10": 0.9417,
+      "n": 24,
+      "score": 0.7924,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.85,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.75
+      }
+     },
+     "graph[jina]": {
+      "R@3": 0.6194,
+      "R@5": 0.6819,
+      "R@8": 0.8361,
+      "R@10": 0.9,
+      "n": 24,
+      "score": 0.7594,
+      "by_category": {
+       "knowledge-update": 0.875,
+       "multi-session": 0.725,
+       "single-session-assistant": 1.0,
+       "single-session-preference": 0.917,
+       "single-session-user": 1.0,
+       "temporal-reasoning": 0.5
+      }
+     }
+    }
+   },
+   "temporal_fallback": {
+    "R@3": 0.5847,
+    "R@5": 0.6819,
+    "R@8": 0.8986,
+    "R@10": 0.9625,
+    "n": 24,
+    "score": 0.7819,
+    "by_category": {
+     "knowledge-update": 1.0,
+     "multi-session": 0.725,
+     "single-session-assistant": 1.0,
+     "single-session-preference": 0.917,
+     "single-session-user": 1.0,
+     "temporal-reasoning": 0.75
+    }
+   },
+   "time_cue_share": 0.25
+  }
+ },
+ "sweep": {
+  "grid_size": 144,
+  "best": {
+   "damping": 0.3,
+   "passage_weight": 0.25,
+   "top_dense": 5,
+   "graph_rrf_weight": 0.5
+  },
+  "dev_score_best": 0.8523,
+  "dev_score_default": 0.8068,
+  "top5": [
+   {
+    "cfg": [
+     0.3,
+     0.25,
+     5,
+     0.5
+    ],
+    "dev": 0.8523
+   },
+   {
+    "cfg": [
+     0.3,
+     0.5,
+     5,
+     0.5
+    ],
+    "dev": 0.8523
+   },
+   {
+    "cfg": [
+     0.3,
+     1.0,
+     5,
+     0.5
+    ],
+    "dev": 0.8523
+   },
+   {
+    "cfg": [
+     0.5,
+     0.5,
+     5,
+     0.5
+    ],
+    "dev": 0.8409
+   },
+   {
+    "cfg": [
+     0.5,
+     1.0,
+     5,
+     0.5
+    ],
+    "dev": 0.8409
+   }
+  ],
+  "test": {
+   "lme": {
+    "dense_jina": {
+     "R@3": 0.6974,
+     "R@5": 0.7513,
+     "R@8": 0.8923,
+     "R@10": 0.8923,
+     "n": 13,
+     "score": 0.8083,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.8,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 1.0,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    },
+    "dense_bm25_jina": {
+     "R@3": 0.5538,
+     "R@5": 0.7205,
+     "R@8": 0.8128,
+     "R@10": 0.9154,
+     "n": 13,
+     "score": 0.7506,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.45,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.833,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    },
+    "ours_default": {
+     "R@3": 0.5795,
+     "R@5": 0.7974,
+     "R@8": 0.8513,
+     "R@10": 0.8923,
+     "n": 13,
+     "score": 0.7801,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.7,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.833,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    },
+    "ours_tuned": {
+     "R@3": 0.5795,
+     "R@5": 0.8128,
+     "R@8": 0.8513,
+     "R@10": 0.9282,
+     "n": 13,
+     "score": 0.7929,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.7,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.833,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    },
+    "ours_tuned_temporal": {
+     "R@3": 0.5795,
+     "R@5": 0.7359,
+     "R@8": 0.8128,
+     "R@10": 0.8897,
+     "n": 13,
+     "score": 0.7545,
+     "by_category": {
+      "knowledge-update": 1.0,
+      "multi-session": 0.45,
+      "single-session-assistant": 1.0,
+      "single-session-preference": 0.833,
+      "single-session-user": 1.0,
+      "temporal-reasoning": 0.5
+     }
+    }
+   }
+  }
+ }
+}

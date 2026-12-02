@@ -1,0 +1,95 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 3157.12it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 2064.18it/s]
+Loading weights:   0%|          | 0/310 [00:00<?, ?it/s]Loading weights:   6%|5         | 18/310 [00:00<00:01, 166.62it/s]Loading weights:  11%|#1        | 35/310 [00:00<00:02, 122.14it/s]Loading weights:  15%|#5        | 48/310 [00:00<00:02, 108.99it/s]Loading weights:  19%|#9        | 60/310 [00:00<00:03, 80.48it/s] Loading weights:  22%|##2       | 69/310 [00:00<00:03, 78.33it/s]Loading weights:  25%|##5       | 78/310 [00:00<00:02, 78.90it/s]Loading weights: 100%|##########| 310/310 [00:00<00:00, 330.94it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|##########| 8/8 [00:00<00:00, 725.74it/s]
+Default prompt name is set to 'document'. This prompt applies unless overridden by `prompt`, `prompt_name`, or a method-specific prompt, including an empty prompt.
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 1000.05it/s]
+== hotpotqa: 100q 999u  warm-build 185s  cold-gliner 60s
+   dense[minilm]    {'R@2': 0.605, 'R@5': 0.815, 'R@10': 0.91, 'n': 100, 'score': 0.7767}
+   bm25[minilm]     {'R@2': 0.58, 'R@5': 0.725, 'R@10': 0.94, 'n': 100, 'score': 0.7483}
+   hybrid[minilm]   {'R@2': 0.595, 'R@5': 0.84, 'R@10': 0.95, 'n': 100, 'score': 0.795}
+   graph[minilm]    {'R@2': 0.585, 'R@5': 0.82, 'R@10': 0.92, 'n': 100, 'score': 0.775}
+   full[minilm]     {'R@2': 0.625, 'R@5': 0.835, 'R@10': 0.93, 'n': 100, 'score': 0.7967}
+   dense[jina]      {'R@2': 0.765, 'R@5': 0.915, 'R@10': 0.98, 'n': 100, 'score': 0.8867}
+   bm25[jina]       {'R@2': 0.58, 'R@5': 0.725, 'R@10': 0.94, 'n': 100, 'score': 0.7483}
+   hybrid[jina]     {'R@2': 0.695, 'R@5': 0.885, 'R@10': 0.975, 'n': 100, 'score': 0.8517}
+   graph[jina]      {'R@2': 0.645, 'R@5': 0.88, 'R@10': 0.98, 'n': 100, 'score': 0.835}
+   full[jina]       {'R@2': 0.695, 'R@5': 0.91, 'R@10': 0.98, 'n': 100, 'score': 0.8617}
+   link gliner        cov=0.98 hit=0.9 prec=0.333 full=0.8617
+   link alias         cov=1.0 hit=0.92 prec=0.302 full=0.8633
+   link alias+gliner  cov=1.0 hit=0.92 prec=0.302 full=0.8633
+   link union         cov=1.0 hit=0.93 prec=0.279 full=0.8633
+   temporal fallback  {'R@2': 0.69, 'R@5': 0.91, 'R@10': 0.98, 'n': 100, 'score': 0.86}
+== 2wikimultihopqa: 100q 786u  warm-build 118s  cold-gliner 52s
+   dense[minilm]    {'R@2': 0.54, 'R@5': 0.7025, 'R@10': 0.7925, 'n': 100, 'score': 0.6783}
+   bm25[minilm]     {'R@2': 0.5675, 'R@5': 0.7275, 'R@10': 0.7725, 'n': 100, 'score': 0.6892}
+   hybrid[minilm]   {'R@2': 0.615, 'R@5': 0.7225, 'R@10': 0.775, 'n': 100, 'score': 0.7042}
+   graph[minilm]    {'R@2': 0.6525, 'R@5': 0.7325, 'R@10': 0.8025, 'n': 100, 'score': 0.7292}
+   full[minilm]     {'R@2': 0.63, 'R@5': 0.74, 'R@10': 0.8075, 'n': 100, 'score': 0.7258}
+   dense[jina]      {'R@2': 0.6875, 'R@5': 0.7725, 'R@10': 0.8425, 'n': 100, 'score': 0.7675}
+   bm25[jina]       {'R@2': 0.5675, 'R@5': 0.7275, 'R@10': 0.7725, 'n': 100, 'score': 0.6892}
+   hybrid[jina]     {'R@2': 0.6625, 'R@5': 0.735, 'R@10': 0.8, 'n': 100, 'score': 0.7325}
+   graph[jina]      {'R@2': 0.69, 'R@5': 0.7825, 'R@10': 0.8375, 'n': 100, 'score': 0.77}
+   full[jina]       {'R@2': 0.6825, 'R@5': 0.765, 'R@10': 0.825, 'n': 100, 'score': 0.7575}
+   link gliner        cov=0.99 hit=0.95 prec=0.468 full=0.7575
+   link alias         cov=1.0 hit=0.97 prec=0.433 full=0.7592
+   link alias+gliner  cov=1.0 hit=0.97 prec=0.433 full=0.7592
+   link union         cov=1.0 hit=0.97 prec=0.412 full=0.7592
+   temporal fallback  {'R@2': 0.6825, 'R@5': 0.765, 'R@10': 0.825, 'n': 100, 'score': 0.7575}
+== musique: 50q 954u  warm-build 155s  cold-gliner 64s
+   dense[minilm]    {'R@2': 0.4483, 'R@5': 0.57, 'R@10': 0.6433, 'n': 50, 'score': 0.5539}
+   bm25[minilm]     {'R@2': 0.42, 'R@5': 0.4867, 'R@10': 0.5483, 'n': 50, 'score': 0.485}
+   hybrid[minilm]   {'R@2': 0.4217, 'R@5': 0.5567, 'R@10': 0.6117, 'n': 50, 'score': 0.53}
+   graph[minilm]    {'R@2': 0.3967, 'R@5': 0.5383, 'R@10': 0.62, 'n': 50, 'score': 0.5183}
+   full[minilm]     {'R@2': 0.425, 'R@5': 0.57, 'R@10': 0.6417, 'n': 50, 'score': 0.5456}
+   dense[jina]      {'R@2': 0.5333, 'R@5': 0.6633, 'R@10': 0.79, 'n': 50, 'score': 0.6622}
+   bm25[jina]       {'R@2': 0.42, 'R@5': 0.4867, 'R@10': 0.5483, 'n': 50, 'score': 0.485}
+   hybrid[jina]     {'R@2': 0.4583, 'R@5': 0.5967, 'R@10': 0.6683, 'n': 50, 'score': 0.5744}
+   graph[jina]      {'R@2': 0.4717, 'R@5': 0.6483, 'R@10': 0.77, 'n': 50, 'score': 0.63}
+   full[jina]       {'R@2': 0.4517, 'R@5': 0.5967, 'R@10': 0.75, 'n': 50, 'score': 0.5994}
+   link gliner        cov=0.98 hit=0.68 prec=0.253 full=0.5994
+   link alias         cov=1.0 hit=0.76 prec=0.282 full=0.6011
+   link alias+gliner  cov=1.0 hit=0.76 prec=0.282 full=0.6011
+   link union         cov=1.0 hit=0.78 prec=0.251 full=0.6017
+   temporal fallback  {'R@2': 0.4617, 'R@5': 0.6167, 'R@10': 0.74, 'n': 50, 'score': 0.6061}
+== locomo: 231q 788u  warm-build 84s  cold-gliner 44s
+   dense[minilm]    {'R@3': 0.3081, 'R@5': 0.4026, 'R@8': 0.4688, 'R@10': 0.5017, 'n': 231, 'score': 0.4203, 'by_category': {'temporal': 0.635, 'open-domain': 0.273, 'multi-hop': 0.228, 'single-hop': 0.487}}
+   bm25[minilm]     {'R@3': 0.4128, 'R@5': 0.4652, 'R@8': 0.5236, 'R@10': 0.551, 'n': 231, 'score': 0.4881, 'by_category': {'temporal': 0.81, 'open-domain': 0.273, 'multi-hop': 0.162, 'single-hop': 0.526}}
+   hybrid[minilm]   {'R@3': 0.3944, 'R@5': 0.4832, 'R@8': 0.5431, 'R@10': 0.5728, 'n': 231, 'score': 0.4984, 'by_category': {'temporal': 0.825, 'open-domain': 0.227, 'multi-hop': 0.197, 'single-hop': 0.548}}
+   graph[minilm]    {'R@3': 0.3403, 'R@5': 0.4097, 'R@8': 0.4779, 'R@10': 0.5017, 'n': 231, 'score': 0.4324, 'by_category': {'temporal': 0.651, 'open-domain': 0.273, 'multi-hop': 0.195, 'single-hop': 0.509}}
+   full[minilm]     {'R@3': 0.4109, 'R@5': 0.4738, 'R@8': 0.5395, 'R@10': 0.5674, 'n': 231, 'score': 0.4979, 'by_category': {'temporal': 0.778, 'open-domain': 0.227, 'multi-hop': 0.235, 'single-hop': 0.553}}
+   dense[jina]      {'R@3': 0.5321, 'R@5': 0.6073, 'R@8': 0.6589, 'R@10': 0.6762, 'n': 231, 'score': 0.6186, 'by_category': {'temporal': 0.841, 'open-domain': 0.545, 'multi-hop': 0.365, 'single-hop': 0.68}}
+   bm25[jina]       {'R@3': 0.4128, 'R@5': 0.4652, 'R@8': 0.5236, 'R@10': 0.551, 'n': 231, 'score': 0.4881, 'by_category': {'temporal': 0.81, 'open-domain': 0.273, 'multi-hop': 0.162, 'single-hop': 0.526}}
+   hybrid[jina]     {'R@3': 0.4944, 'R@5': 0.5784, 'R@8': 0.6253, 'R@10': 0.6441, 'n': 231, 'score': 0.5856, 'by_category': {'temporal': 0.921, 'open-domain': 0.273, 'multi-hop': 0.22, 'single-hop': 0.649}}
+   graph[jina]      {'R@3': 0.5303, 'R@5': 0.5988, 'R@8': 0.6661, 'R@10': 0.6762, 'n': 231, 'score': 0.6179, 'by_category': {'temporal': 0.841, 'open-domain': 0.455, 'multi-hop': 0.404, 'single-hop': 0.689}}
+   full[jina]       {'R@3': 0.5348, 'R@5': 0.5939, 'R@8': 0.6569, 'R@10': 0.7023, 'n': 231, 'score': 0.622, 'by_category': {'temporal': 0.889, 'open-domain': 0.545, 'multi-hop': 0.319, 'single-hop': 0.667}}
+   link gliner        cov=0.996 hit=0.913 prec=0.006 full=0.622
+   link alias         cov=0.996 hit=0.887 prec=0.007 full=0.622
+   link alias+gliner  cov=0.996 hit=0.887 prec=0.007 full=0.622
+   link union         cov=0.996 hit=0.913 prec=0.007 full=0.622
+   temporal fallback  {'R@3': 0.5175, 'R@5': 0.5939, 'R@8': 0.6655, 'R@10': 0.7023, 'n': 231, 'score': 0.6198, 'by_category': {'temporal': 0.921, 'open-domain': 0.545, 'multi-hop': 0.319, 'single-hop': 0.667}}
+== lme: 24q 476u  warm-build 10s  cold-gliner 0s
+   dense[minilm]    {'R@3': 0.5639, 'R@5': 0.6194, 'R@8': 0.8153, 'R@10': 0.9, 'n': 24, 'score': 0.7247, 'by_category': {'knowledge-update': 0.625, 'multi-session': 0.725, 'single-session-assistant': 1.0, 'single-session-preference': 0.792, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+   bm25[minilm]     {'R@3': 0.5292, 'R@5': 0.6542, 'R@8': 0.7514, 'R@10': 0.8069, 'n': 24, 'score': 0.6854, 'by_category': {'knowledge-update': 0.875, 'multi-session': 0.55, 'single-session-assistant': 0.75, 'single-session-preference': 0.458, 'single-session-user': 1.0, 'temporal-reasoning': 0.875}}
+   hybrid[minilm]   {'R@3': 0.5708, 'R@5': 0.7236, 'R@8': 0.7861, 'R@10': 0.8778, 'n': 24, 'score': 0.7396, 'by_category': {'knowledge-update': 0.75, 'multi-session': 0.675, 'single-session-assistant': 0.75, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.625}}
+   graph[minilm]    {'R@3': 0.5278, 'R@5': 0.7028, 'R@8': 0.7861, 'R@10': 0.8625, 'n': 24, 'score': 0.7198, 'by_category': {'knowledge-update': 0.625, 'multi-session': 0.55, 'single-session-assistant': 1.0, 'single-session-preference': 0.792, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+   full[minilm]     {'R@3': 0.5847, 'R@5': 0.6194, 'R@8': 0.8569, 'R@10': 0.8986, 'n': 24, 'score': 0.7399, 'by_category': {'knowledge-update': 0.75, 'multi-session': 0.85, 'single-session-assistant': 1.0, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.625}}
+   dense[jina]      {'R@3': 0.7111, 'R@5': 0.7611, 'R@8': 0.9, 'R@10': 0.9208, 'n': 24, 'score': 0.8233, 'by_category': {'knowledge-update': 0.875, 'multi-session': 0.775, 'single-session-assistant': 1.0, 'single-session-preference': 1.0, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+   bm25[jina]       {'R@3': 0.5292, 'R@5': 0.6542, 'R@8': 0.7514, 'R@10': 0.8069, 'n': 24, 'score': 0.6854, 'by_category': {'knowledge-update': 0.875, 'multi-session': 0.55, 'single-session-assistant': 0.75, 'single-session-preference': 0.458, 'single-session-user': 1.0, 'temporal-reasoning': 0.875}}
+   hybrid[jina]     {'R@3': 0.5708, 'R@5': 0.7236, 'R@8': 0.8569, 'R@10': 0.9542, 'n': 24, 'score': 0.7764, 'by_category': {'knowledge-update': 1.0, 'multi-session': 0.725, 'single-session-assistant': 1.0, 'single-session-preference': 0.667, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+   graph[jina]      {'R@3': 0.5778, 'R@5': 0.6819, 'R@8': 0.8361, 'R@10': 0.9208, 'n': 24, 'score': 0.7542, 'by_category': {'knowledge-update': 1.0, 'multi-session': 0.6, 'single-session-assistant': 1.0, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.5}}
+   full[jina]       {'R@3': 0.5847, 'R@5': 0.7236, 'R@8': 0.9194, 'R@10': 0.9417, 'n': 24, 'score': 0.7924, 'by_category': {'knowledge-update': 1.0, 'multi-session': 0.85, 'single-session-assistant': 1.0, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+   link gliner        cov=0.917 hit=0.75 prec=0.381 full=0.7924
+   link alias         cov=0.958 hit=0.792 prec=0.435 full=0.7997
+   link alias+gliner  cov=0.958 hit=0.792 prec=0.435 full=0.7997
+   link union         cov=0.958 hit=0.792 prec=0.368 full=0.7924
+   temporal fallback  {'R@3': 0.5847, 'R@5': 0.6819, 'R@8': 0.8986, 'R@10': 0.9625, 'n': 24, 'score': 0.7819, 'by_category': {'knowledge-update': 1.0, 'multi-session': 0.725, 'single-session-assistant': 1.0, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+sweep 144 configs in 33s; best on dev: damping=0.5 passage_weight=1.0 top_dense=5 graph_rrf_weight=2.0  (dev score 0.7504, default 0.7318)
+   TEST hotpotqa         dense=0.9 dense+bm25=0.875 ours_default=0.8806 ours_tuned=0.8944 +temporal=0.8917
+   TEST 2wikimultihopqa  dense=0.7383 dense+bm25=0.7067 ours_default=0.7383 ours_tuned=0.765 +temporal=0.765
+   TEST musique          dense=0.7063 dense+bm25=0.5645 ours_default=0.619 ours_tuned=0.6587 +temporal=0.6319
+   TEST locomo           dense=0.5865 dense+bm25=0.573 ours_default=0.5781 ours_tuned=0.5924 +temporal=0.5903
+   TEST lme              dense=0.8083 dense+bm25=0.7506 ours_default=0.7801 ours_tuned=0.7718 +temporal=0.7526
+saved D:\MyDownloads\Gliner-Relex\bench\results\improved.json
+exit 0

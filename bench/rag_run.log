@@ -1,0 +1,45 @@
+[hotpotqa] questions=100 passages=999
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 905.86it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 2739.93it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ingest] 1722s for 999 passages -> {'units': 999, 'entities': 5052, 'rel_edges': 4516, 'mention_edges': 7067}
+  dense        {'R@2': 0.605, 'R@5': 0.815, 'R@10': 0.91, 'ms_per_query': 0.2}
+  bm25         {'R@2': 0.58, 'R@5': 0.725, 'R@10': 0.94, 'ms_per_query': 11.2}
+  dense+bm25   {'R@2': 0.595, 'R@5': 0.84, 'R@10': 0.95, 'ms_per_query': 0.2}
+  ours_graph   {'R@2': 0.585, 'R@5': 0.82, 'R@10': 0.92, 'ms_per_query': 549.6}
+  ours_hybrid  {'R@2': 0.61, 'R@5': 0.84, 'R@10': 0.915, 'ms_per_query': 549.8}
+  ours_full    {'R@2': 0.625, 'R@5': 0.835, 'R@10': 0.93, 'ms_per_query': 549.6}
+  QA dense+bm25  {'n': 20, 'EM': 0.5, 'F1': 0.567, 'prompt_tokens': 12468, 'completion_tokens': 859, 'reasoning_tokens': 634, 'tokens_per_question': 666.4}
+  QA ours_full   {'n': 20, 'EM': 0.4, 'F1': 0.5, 'prompt_tokens': 12531, 'completion_tokens': 1010, 'reasoning_tokens': 784, 'tokens_per_question': 677.0}
+  QA oracle      {'n': 20, 'EM': 0.5, 'F1': 0.636, 'prompt_tokens': 6623, 'completion_tokens': 742, 'reasoning_tokens': 505, 'tokens_per_question': 368.2}
+saved D:\MyDownloads\Gliner-Relex\bench\results\rag_hotpotqa.json
+[2wikimultihopqa] questions=100 passages=786
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 688.78it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:  34%|###3      | 35/103 [00:00<00:00, 339.55it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 708.30it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ingest] 1031s for 786 passages -> {'units': 786, 'entities': 3418, 'rel_edges': 3016, 'mention_edges': 4897}
+  dense        {'R@2': 0.54, 'R@5': 0.7025, 'R@10': 0.7925, 'ms_per_query': 0.4}
+  bm25         {'R@2': 0.5675, 'R@5': 0.7275, 'R@10': 0.7725, 'ms_per_query': 12.0}
+  dense+bm25   {'R@2': 0.615, 'R@5': 0.7225, 'R@10': 0.775, 'ms_per_query': 0.4}
+  ours_graph   {'R@2': 0.6525, 'R@5': 0.7325, 'R@10': 0.8025, 'ms_per_query': 1097.3}
+  ours_hybrid  {'R@2': 0.5625, 'R@5': 0.72, 'R@10': 0.7925, 'ms_per_query': 1097.7}
+  ours_full    {'R@2': 0.63, 'R@5': 0.74, 'R@10': 0.8075, 'ms_per_query': 1097.3}
+  QA dense+bm25  {'n': 20, 'EM': 0.6, 'F1': 0.633, 'prompt_tokens': 10077, 'completion_tokens': 915, 'reasoning_tokens': 675, 'tokens_per_question': 549.6}
+  QA ours_full   {'n': 20, 'EM': 0.6, 'F1': 0.6, 'prompt_tokens': 10294, 'completion_tokens': 1006, 'reasoning_tokens': 767, 'tokens_per_question': 565.0}
+  QA oracle      {'n': 20, 'EM': 0.85, 'F1': 0.883, 'prompt_tokens': 6668, 'completion_tokens': 935, 'reasoning_tokens': 675, 'tokens_per_question': 380.1}
+saved D:\MyDownloads\Gliner-Relex\bench\results\rag_2wikimultihopqa.json
+[musique] questions=50 passages=954
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 370.36it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1389.83it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ingest] 595s for 954 passages -> {'units': 954, 'entities': 4647, 'rel_edges': 4057, 'mention_edges': 6266}
+  dense        {'R@2': 0.4483, 'R@5': 0.57, 'R@10': 0.6433, 'ms_per_query': 0.2}
+  bm25         {'R@2': 0.42, 'R@5': 0.4867, 'R@10': 0.5483, 'ms_per_query': 10.4}
+  dense+bm25   {'R@2': 0.4217, 'R@5': 0.5567, 'R@10': 0.6117, 'ms_per_query': 0.2}
+  ours_graph   {'R@2': 0.3967, 'R@5': 0.5383, 'R@10': 0.62, 'ms_per_query': 428.7}
+  ours_hybrid  {'R@2': 0.4333, 'R@5': 0.5667, 'R@10': 0.6333, 'ms_per_query': 428.9}
+  ours_full    {'R@2': 0.425, 'R@5': 0.57, 'R@10': 0.6417, 'ms_per_query': 428.7}
+  QA dense+bm25  {'n': 20, 'EM': 0.3, 'F1': 0.342, 'prompt_tokens': 11908, 'completion_tokens': 1442, 'reasoning_tokens': 1212, 'tokens_per_question': 667.5}
+  QA ours_full   {'n': 20, 'EM': 0.25, 'F1': 0.292, 'prompt_tokens': 11678, 'completion_tokens': 1309, 'reasoning_tokens': 1079, 'tokens_per_question': 649.4}
+  QA oracle      {'n': 20, 'EM': 0.65, 'F1': 0.675, 'prompt_tokens': 8312, 'completion_tokens': 1346, 'reasoning_tokens': 1097, 'tokens_per_question': 482.9}
+saved D:\MyDownloads\Gliner-Relex\bench\results\rag_musique.json

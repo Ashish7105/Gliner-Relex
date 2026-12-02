@@ -1,0 +1,122 @@
+{
+ "dataset": "hotpotqa",
+ "questions": 100,
+ "passages": 999,
+ "k": 5,
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "load_seconds": 12.6,
+ "ingest_seconds": 1722.1,
+ "ingest_ms_per_passage": 1723.8,
+ "graph": {
+  "units": 999,
+  "entities": 5052,
+  "rel_edges": 4516,
+  "mention_edges": 7067
+ },
+ "query_entity_link_rate": 0.98,
+ "retrieval": {
+  "dense": {
+   "R@2": 0.605,
+   "R@5": 0.815,
+   "R@10": 0.91,
+   "ms_per_query": 0.2
+  },
+  "bm25": {
+   "R@2": 0.58,
+   "R@5": 0.725,
+   "R@10": 0.94,
+   "ms_per_query": 11.2
+  },
+  "dense+bm25": {
+   "R@2": 0.595,
+   "R@5": 0.84,
+   "R@10": 0.95,
+   "ms_per_query": 0.2
+  },
+  "ours_graph": {
+   "R@2": 0.585,
+   "R@5": 0.82,
+   "R@10": 0.92,
+   "ms_per_query": 549.6
+  },
+  "ours_hybrid": {
+   "R@2": 0.61,
+   "R@5": 0.84,
+   "R@10": 0.915,
+   "ms_per_query": 549.8
+  },
+  "ours_full": {
+   "R@2": 0.625,
+   "R@5": 0.835,
+   "R@10": 0.93,
+   "ms_per_query": 549.6
+  }
+ },
+ "qa": {
+  "dense+bm25": {
+   "n": 20,
+   "EM": 0.5,
+   "F1": 0.567,
+   "prompt_tokens": 12468,
+   "completion_tokens": 859,
+   "reasoning_tokens": 634,
+   "tokens_per_question": 666.4
+  },
+  "ours_full": {
+   "n": 20,
+   "EM": 0.4,
+   "F1": 0.5,
+   "prompt_tokens": 12531,
+   "completion_tokens": 1010,
+   "reasoning_tokens": 784,
+   "tokens_per_question": 677.0
+  },
+  "oracle": {
+   "n": 20,
+   "EM": 0.5,
+   "F1": 0.636,
+   "prompt_tokens": 6623,
+   "completion_tokens": 742,
+   "reasoning_tokens": 505,
+   "tokens_per_question": 368.2
+  }
+ },
+ "profile": {
+  "gliner_inference": {
+   "seconds": 1269.72,
+   "calls": 1122
+  },
+  "entity_resolution": {
+   "seconds": 343.82,
+   "calls": 7461
+  },
+  "embedding": {
+   "seconds": 121.75,
+   "calls": 1124
+  },
+  "query_entity_linking": {
+   "seconds": 54.16,
+   "calls": 100
+  },
+  "label_retrieval": {
+   "seconds": 0.95,
+   "calls": 2044
+  },
+  "ppr": {
+   "seconds": 0.77,
+   "calls": 100
+  }
+ },
+ "pipeline_stats": {
+  "chunks": 1022,
+  "fact_added": 4502,
+  "docs": 999,
+  "band_to_review": 1257,
+  "band_verified": 1290,
+  "types_reconciled": 862,
+  "fact_evidence": 766,
+  "fact_closed_new": 20,
+  "fact_closed": 1,
+  "fact_quarantined": 6
+ }
+}

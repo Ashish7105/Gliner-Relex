@@ -1,0 +1,97 @@
+{
+ "dataset": "hotpotqa",
+ "questions": 6,
+ "passages": 60,
+ "k": 5,
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "load_seconds": 21.2,
+ "ingest_seconds": 72.3,
+ "ingest_ms_per_passage": 1204.2,
+ "graph": {
+  "units": 60,
+  "entities": 404,
+  "rel_edges": 302,
+  "mention_edges": 474
+ },
+ "query_entity_link_rate": 1.0,
+ "retrieval": {
+  "dense": {
+   "R@2": 0.4167,
+   "R@5": 0.6667,
+   "R@10": 0.9167,
+   "ms_per_query": 0.2
+  },
+  "bm25": {
+   "R@2": 0.25,
+   "R@5": 0.5,
+   "R@10": 1.0,
+   "ms_per_query": 0.4
+  },
+  "dense+bm25": {
+   "R@2": 0.4167,
+   "R@5": 0.5,
+   "R@10": 1.0,
+   "ms_per_query": 0.1
+  },
+  "ours_graph": {
+   "R@2": 0.5833,
+   "R@5": 0.9167,
+   "R@10": 1.0,
+   "ms_per_query": 201.3
+  },
+  "ours_hybrid": {
+   "R@2": 0.4167,
+   "R@5": 0.75,
+   "R@10": 1.0,
+   "ms_per_query": 201.4
+  },
+  "ours_full": {
+   "R@2": 0.4167,
+   "R@5": 0.6667,
+   "R@10": 1.0,
+   "ms_per_query": 201.3
+  }
+ },
+ "qa": {},
+ "profile": {
+  "gliner_inference": {
+   "seconds": 67.42,
+   "calls": 144
+  },
+  "embedding": {
+   "seconds": 5.25,
+   "calls": 152
+  },
+  "query_entity_linking": {
+   "seconds": 1.2,
+   "calls": 6
+  },
+  "entity_resolution": {
+   "seconds": 0.51,
+   "calls": 500
+  },
+  "label_retrieval": {
+   "seconds": 0.05,
+   "calls": 276
+  },
+  "ppr": {
+   "seconds": 0.01,
+   "calls": 6
+  }
+ },
+ "pipeline_stats": {
+  "chunks": 71,
+  "fact_added": 301,
+  "docs": 60,
+  "fallbacks": 67,
+  "chunks_to_review": 67,
+  "band_to_review": 64,
+  "band_verified": 103,
+  "types_reconciled": 76,
+  "fact_evidence": 33,
+  "llm_triples_added": 4,
+  "fact_closed_new": 2,
+  "fact_quarantined": 1,
+  "label_inserted": 1
+ }
+}

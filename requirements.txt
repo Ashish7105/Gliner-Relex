@@ -1,0 +1,15 @@
+gliner>=0.2.30
+sentence-transformers
+numpy
+pypdf
+reportlab
+
+# --- benchmarks / improved retrieval (bench/) ---
+peft                 # needed by jinaai/jina-embeddings-v5-text-small (loaded with trust_remote_code)
+# torch: for an NVIDIA GPU install the CUDA build first (this is what the reported numbers used):
+#   pip install "torch==2.14.1+cu126" --index-url https://download.pytorch.org/whl/cu126
+# CPU-only works too (about 3-6x slower ingest); set KG_DEVICE=cpu to force it.
+
+# --- optional ---
+# anthropic          # real LLM fallback when ANTHROPIC_API_KEY is set (default model claude-haiku-5-5)
+# neo4j              # memgraph_load.py (untested against a live server)

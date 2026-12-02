@@ -1,0 +1,99 @@
+{
+ "triples": [
+  [
+   "Priya Sharma",
+   "works at",
+   "Docfyn"
+  ],
+  [
+   "Priya Sharma",
+   "works at",
+   "Acme Digital"
+  ],
+  [
+   "Heritage Hospitals",
+   "approved",
+   "Google Ads budget"
+  ],
+  [
+   "Amit Rao",
+   "works at",
+   "Heritage Hospitals"
+  ],
+  [
+   "Sunita Rao",
+   "works at",
+   "Heritage Hospitals"
+  ],
+  [
+   "Heritage Hospitals",
+   "located in",
+   "Hyderabad"
+  ],
+  [
+   "Sunita Rao",
+   "manages",
+   "finance team"
+  ],
+  [
+   "Docfyn",
+   "manages",
+   "Google Ads campaign"
+  ],
+  [
+   "Sunita Rao",
+   "approved",
+   "NABH awareness campaign"
+  ],
+  [
+   "Amit Rao",
+   "approved",
+   "NABH awareness campaign"
+  ]
+ ],
+ "clusters": [
+  {
+   "id": "priya",
+   "mentions": [
+    [
+     "email_01",
+     "Priya Sharma"
+    ],
+    [
+     "email_02",
+     "Priya"
+    ],
+    [
+     "chat_01",
+     "Priya Sharma"
+    ]
+   ]
+  },
+  {
+   "id": "amit",
+   "mentions": [
+    [
+     "email_01",
+     "Amit Rao"
+    ],
+    [
+     "chat_01",
+     "Amit Rao"
+    ]
+   ]
+  },
+  {
+   "id": "sunita",
+   "mentions": [
+    [
+     "email_01",
+     "Sunita Rao"
+    ],
+    [
+     "report_01",
+     "Sunita Rao"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,602 @@
+[
+ {
+  "id": "ent_0000",
+  "kind": "entity_type",
+  "name": "person",
+  "description": "A human being, usually named",
+  "aliases": [
+   "individual",
+   "employee",
+   "doctor"
+  ],
+  "examples": [
+   "Priya confirmed the schedule.",
+   "Dr Rao joined the call."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 12,
+  "fired_count": 12,
+  "retrieved_count": 9,
+  "avg_score": 0.9249039093653362,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0001",
+  "kind": "entity_type",
+  "name": "organization",
+  "description": "A company, hospital, agency or institution",
+  "aliases": [
+   "company",
+   "hospital",
+   "agency"
+  ],
+  "examples": [
+   "Docfyn is a healthcare startup.",
+   "Heritage Hospitals approved it."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 12,
+  "fired_count": 12,
+  "retrieved_count": 9,
+  "avg_score": 0.8737349261840185,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0002",
+  "kind": "entity_type",
+  "name": "location",
+  "description": "A place, city, building or facility",
+  "aliases": [
+   "city",
+   "place",
+   "facility"
+  ],
+  "examples": [
+   "The clinic is in Hyderabad."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.9932875037193298,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:59Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0003",
+  "kind": "entity_type",
+  "name": "date",
+  "description": "A calendar date or time expression",
+  "aliases": [
+   "time"
+  ],
+  "examples": [
+   "The meeting is on 12 Nov."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.9598685503005981,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0004",
+  "kind": "entity_type",
+  "name": "product",
+  "description": "A product, service, tool or software",
+  "aliases": [
+   "service",
+   "tool"
+  ],
+  "examples": [
+   "Google Ads is used for campaigns."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "schema_org",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.9265220165252686,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0005",
+  "kind": "entity_type",
+  "name": "event",
+  "description": "A meeting, surgery, launch or other happening",
+  "aliases": [
+   "meeting"
+  ],
+  "examples": [
+   "The OT schedule review meeting."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "schema_org",
+  "status": "seed",
+  "usage_count": 2,
+  "fired_count": 2,
+  "retrieved_count": 9,
+  "avg_score": 0.6796298623085022,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0006",
+  "kind": "entity_type",
+  "name": "budget",
+  "description": "A sum of money allocated for something",
+  "aliases": [
+   "funds"
+  ],
+  "examples": [
+   "The Google Ads budget is 5 lakh."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.6116595268249512,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0007",
+  "kind": "entity_type",
+  "name": "campaign",
+  "description": "A marketing or outreach campaign",
+  "aliases": [
+   "promotion"
+  ],
+  "examples": [
+   "The NABH awareness campaign."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 3,
+  "fired_count": 3,
+  "retrieved_count": 9,
+  "avg_score": 0.8274460236231486,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0008",
+  "kind": "entity_type",
+  "name": "document",
+  "description": "A file, report, invoice or contract",
+  "aliases": [
+   "invoice",
+   "report",
+   "contract"
+  ],
+  "examples": [
+   "The invoice was attached."
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "schema_org",
+  "status": "seed",
+  "usage_count": 2,
+  "fired_count": 2,
+  "retrieved_count": 9,
+  "avg_score": 0.9751146733760834,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "ent_0009",
+  "kind": "entity_type",
+  "name": "role",
+  "description": "A job title or professional specialty",
+  "aliases": [
+   "job title",
+   "position"
+  ],
+  "examples": [
+   "Cardiologist",
+   "Head of Finance"
+  ],
+  "head_types": [],
+  "tail_types": [],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "wikidata",
+  "status": "seed",
+  "usage_count": 3,
+  "fired_count": 3,
+  "retrieved_count": 9,
+  "avg_score": 0.8619444966316223,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:59Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0010",
+  "kind": "relation_type",
+  "name": "works at",
+  "description": "Person is employed by an organization",
+  "aliases": [
+   "employed by",
+   "works for",
+   "joined"
+  ],
+  "examples": [
+   "Priya works at Docfyn.",
+   "Amit is employed by Heritage Hospitals."
+  ],
+  "head_types": [
+   "person"
+  ],
+  "tail_types": [
+   "organization"
+  ],
+  "functional": true,
+  "incompatible_with": [],
+  "source": "wikidata",
+  "status": "seed",
+  "usage_count": 12,
+  "fired_count": 12,
+  "retrieved_count": 9,
+  "avg_score": 0.9023536801338196,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:59Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0011",
+  "kind": "relation_type",
+  "name": "approved",
+  "description": "Someone or some organization approved or sanctioned something",
+  "aliases": [
+   "signed off",
+   "sanctioned"
+  ],
+  "examples": [
+   "Heritage Hospitals approved the budget."
+  ],
+  "head_types": [
+   "person",
+   "organization"
+  ],
+  "tail_types": [
+   "budget",
+   "campaign",
+   "document",
+   "event",
+   "product",
+   "other"
+  ],
+  "functional": false,
+  "incompatible_with": [
+   "rejected"
+  ],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 3,
+  "fired_count": 3,
+  "retrieved_count": 9,
+  "avg_score": 0.9185935854911804,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0012",
+  "kind": "relation_type",
+  "name": "located in",
+  "description": "Entity is physically located in a place",
+  "aliases": [
+   "based in",
+   "situated in"
+  ],
+  "examples": [
+   "The clinic is located in Hyderabad."
+  ],
+  "head_types": [
+   "organization",
+   "event",
+   "person",
+   "location"
+  ],
+  "tail_types": [
+   "location"
+  ],
+  "functional": true,
+  "incompatible_with": [],
+  "source": "wikidata",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.932220458984375,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:59Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0013",
+  "kind": "relation_type",
+  "name": "sent to",
+  "description": "A message or document was sent to a person or organization",
+  "aliases": [
+   "emailed",
+   "forwarded to"
+  ],
+  "examples": [
+   "Priya sent the invoice to Amit."
+  ],
+  "head_types": [
+   "person",
+   "organization",
+   "document"
+  ],
+  "tail_types": [
+   "person",
+   "organization"
+  ],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "schema_org",
+  "status": "seed",
+  "usage_count": 3,
+  "fired_count": 3,
+  "retrieved_count": 9,
+  "avg_score": 0.8447301586469015,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0014",
+  "kind": "relation_type",
+  "name": "scheduled for",
+  "description": "An event or task is scheduled for a date or place",
+  "aliases": [
+   "planned for",
+   "due on"
+  ],
+  "examples": [
+   "The OT review is scheduled for Monday."
+  ],
+  "head_types": [
+   "event",
+   "other"
+  ],
+  "tail_types": [
+   "date",
+   "location"
+  ],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 2,
+  "fired_count": 2,
+  "retrieved_count": 9,
+  "avg_score": 0.9612814486026764,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0015",
+  "kind": "relation_type",
+  "name": "reports to",
+  "description": "Person reports to another person (manager)",
+  "aliases": [
+   "managed by"
+  ],
+  "examples": [
+   "Priya reports to Amit."
+  ],
+  "head_types": [
+   "person"
+  ],
+  "tail_types": [
+   "person"
+  ],
+  "functional": true,
+  "incompatible_with": [],
+  "source": "wikidata",
+  "status": "seed",
+  "usage_count": 0,
+  "fired_count": 0,
+  "retrieved_count": 9,
+  "avg_score": 0.0,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:49Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0016",
+  "kind": "relation_type",
+  "name": "manages",
+  "description": "Person manages a team, project, campaign or budget",
+  "aliases": [
+   "leads",
+   "heads",
+   "owns"
+  ],
+  "examples": [
+   "Sunita manages the finance team."
+  ],
+  "head_types": [
+   "person"
+  ],
+  "tail_types": [
+   "organization",
+   "campaign",
+   "budget",
+   "event",
+   "other"
+  ],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 3,
+  "fired_count": 3,
+  "retrieved_count": 9,
+  "avg_score": 0.9867569804191589,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0017",
+  "kind": "relation_type",
+  "name": "confirmed",
+  "description": "Person confirmed a fact, booking or decision",
+  "aliases": [
+   "verified"
+  ],
+  "examples": [
+   "Priya confirmed the booking."
+  ],
+  "head_types": [
+   "person",
+   "organization"
+  ],
+  "tail_types": [
+   "event",
+   "budget",
+   "document",
+   "campaign",
+   "other"
+  ],
+  "functional": false,
+  "incompatible_with": [],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 2,
+  "fired_count": 2,
+  "retrieved_count": 9,
+  "avg_score": 0.8974921107292175,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:20:01Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0018",
+  "kind": "relation_type",
+  "name": "has role",
+  "description": "Person holds a job title or specialty",
+  "aliases": [
+   "is a",
+   "serves as",
+   "works as"
+  ],
+  "examples": [
+   "Amit Rao is a cardiologist.",
+   "Sunita is Head of Finance."
+  ],
+  "head_types": [
+   "person"
+  ],
+  "tail_types": [
+   "role",
+   "other"
+  ],
+  "functional": true,
+  "incompatible_with": [],
+  "source": "wikidata",
+  "status": "seed",
+  "usage_count": 2,
+  "fired_count": 2,
+  "retrieved_count": 9,
+  "avg_score": 0.9752106368541718,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:55Z",
+  "embedding": null
+ },
+ {
+  "id": "rel_0019",
+  "kind": "relation_type",
+  "name": "rejected",
+  "description": "Someone or some organization rejected or declined something",
+  "aliases": [
+   "declined",
+   "turned down"
+  ],
+  "examples": [
+   "Heritage Hospitals rejected the proposal."
+  ],
+  "head_types": [
+   "person",
+   "organization"
+  ],
+  "tail_types": [
+   "budget",
+   "campaign",
+   "document",
+   "event",
+   "product",
+   "other"
+  ],
+  "functional": false,
+  "incompatible_with": [
+   "approved"
+  ],
+  "source": "user",
+  "status": "seed",
+  "usage_count": 1,
+  "fired_count": 1,
+  "retrieved_count": 9,
+  "avg_score": 0.7806516885757446,
+  "created_at": "2026-11-17T20:19:49Z",
+  "updated_at": "2026-11-17T20:19:56Z",
+  "embedding": null
+ }
+]

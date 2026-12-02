@@ -1,0 +1,306 @@
+[
+ {
+  "doc": "chat_01",
+  "chunk": 0,
+  "retrieved_rel": [
+   "sent to",
+   "reports to",
+   "works at",
+   "has role",
+   "confirmed",
+   "located in",
+   "scheduled for",
+   "approved",
+   "rejected",
+   "manages"
+  ],
+  "retrieved_ent": [
+   "campaign",
+   "person",
+   "event",
+   "location",
+   "document",
+   "organization",
+   "role",
+   "date",
+   "budget",
+   "product"
+  ],
+  "quality": {
+   "skip": false,
+   "low": false,
+   "reasons": [],
+   "best": 0.957,
+   "other_share": 0.0,
+   "isolated": 0
+  },
+  "fallback": false,
+  "retry_low": false,
+  "fired_rel": [
+   "approved",
+   "sent to",
+   "works at"
+  ]
+ },
+ {
+  "doc": "email_01",
+  "chunk": 0,
+  "retrieved_rel": [
+   "works at",
+   "has role",
+   "confirmed",
+   "reports to",
+   "rejected",
+   "approved",
+   "sent to",
+   "located in",
+   "manages",
+   "scheduled for"
+  ],
+  "retrieved_ent": [
+   "organization",
+   "campaign",
+   "role",
+   "person",
+   "location",
+   "budget",
+   "event",
+   "product",
+   "date",
+   "document"
+  ],
+  "quality": {
+   "skip": false,
+   "low": false,
+   "reasons": [],
+   "best": 0.992,
+   "other_share": 0.0,
+   "isolated": 0
+  },
+  "fallback": false,
+  "retry_low": false,
+  "fired_rel": [
+   "has role",
+   "manages",
+   "works at"
+  ]
+ },
+ {
+  "doc": "email_02",
+  "chunk": 0,
+  "retrieved_rel": [
+   "scheduled for",
+   "confirmed",
+   "approved",
+   "works at",
+   "has role",
+   "rejected",
+   "sent to",
+   "reports to",
+   "located in",
+   "manages"
+  ],
+  "retrieved_ent": [
+   "budget",
+   "event",
+   "organization",
+   "person",
+   "role",
+   "product",
+   "date",
+   "location",
+   "campaign",
+   "document"
+  ],
+  "quality": {
+   "skip": false,
+   "low": false,
+   "reasons": [],
+   "best": 0.992,
+   "other_share": 0.12,
+   "isolated": 0
+  },
+  "fallback": false,
+  "retry_low": false,
+  "fired_rel": [
+   "approved",
+   "confirmed",
+   "rejected",
+   "scheduled for",
+   "works at"
+  ]
+ },
+ {
+  "doc": "email_03",
+  "chunk": 0,
+  "retrieved_rel": [
+   "sent to",
+   "confirmed",
+   "reports to",
+   "has role",
+   "scheduled for",
+   "works at",
+   "approved",
+   "located in",
+   "rejected",
+   "manages"
+  ],
+  "retrieved_ent": [
+   "document",
+   "organization",
+   "person",
+   "event",
+   "date",
+   "role",
+   "campaign",
+   "location",
+   "budget",
+   "product"
+  ],
+  "quality": {
+   "skip": false,
+   "low": false,
+   "reasons": [],
+   "best": 0.82,
+   "other_share": 0.0,
+   "isolated": 0
+  },
+  "fallback": false,
+  "retry_low": false,
+  "fired_rel": [
+   "sent to",
+   "works at"
+  ]
+ },
+ {
+  "doc": "email_04",
+  "chunk": 0,
+  "retrieved_rel": [
+   "works at",
+   "confirmed",
+   "reports to",
+   "sent to",
+   "has role",
+   "located in",
+   "manages",
+   "scheduled for",
+   "rejected",
+   "approved"
+  ],
+  "retrieved_ent": [
+   "person",
+   "organization",
+   "role",
+   "campaign",
+   "location",
+   "date",
+   "event",
+   "document",
+   "budget",
+   "product"
+  ],
+  "quality": {
+   "skip": false,
+   "low": false,
+   "reasons": [],
+   "best": 0.983,
+   "other_share": 0.0,
+   "isolated": 0
+  },
+  "fallback": false,
+  "retry_low": false,
+  "fired_rel": [
+   "works at"
+  ]
+ },
+ {
+  "doc": "report_01",
+  "chunk": 0,
+  "retrieved_rel": [
+   "located in",
+   "has role",
+   "manages",
+   "approved",
+   "works at",
+   "rejected",
+   "confirmed",
+   "reports to",
+   "sent to",
+   "scheduled for"
+  ],
+  "retrieved_ent": [
+   "location",
+   "organization",
+   "role",
+   "person",
+   "campaign",
+   "event",
+   "budget",
+   "document",
+   "date",
+   "product"
+  ],
+  "quality": {
+   "skip": false,
+   "low": true,
+   "reasons": [
+    "isolated_entities"
+   ],
+   "best": 0.961,
+   "other_share": 0.0,
+   "isolated": 1
+  },
+  "fallback": true,
+  "retry_low": false,
+  "fired_rel": [
+   "located in",
+   "manages",
+   "works at"
+  ]
+ },
+ {
+  "doc": "report_01",
+  "chunk": 1,
+  "retrieved_rel": [
+   "works at",
+   "approved",
+   "has role",
+   "rejected",
+   "manages",
+   "reports to",
+   "confirmed",
+   "scheduled for",
+   "located in",
+   "sent to"
+  ],
+  "retrieved_ent": [
+   "campaign",
+   "organization",
+   "product",
+   "budget",
+   "event",
+   "person",
+   "location",
+   "role",
+   "date",
+   "document"
+  ],
+  "quality": {
+   "skip": false,
+   "low": true,
+   "reasons": [
+    "isolated_entities"
+   ],
+   "best": 0.934,
+   "other_share": 0.0,
+   "isolated": 3
+  },
+  "fallback": true,
+  "retry_low": true,
+  "fired_rel": [
+   "approved",
+   "confirmed",
+   "manages"
+  ]
+ }
+]

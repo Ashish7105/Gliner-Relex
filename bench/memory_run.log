@@ -1,0 +1,85 @@
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 698.67it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 2359.72it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[locomo conv 0] turns=419 qa=199
+  ingest 178s (425 ms/turn) {'units': 419, 'entities': 1218, 'rel_edges': 691, 'mention_edges': 1574}
+[locomo conv 1] turns=369 qa=105
+  ingest 104s (281 ms/turn) {'units': 369, 'entities': 942, 'rel_edges': 715, 'mention_edges': 1327}
+  dense        {'R@3': 0.3081, 'R@5': 0.4026, 'R@8': 0.4688, 'R@10': 0.5017, 'R@8_by_category': {'multi-hop': 0.228, 'temporal': 0.635, 'open-domain': 0.273, 'single-hop': 0.487}}
+  bm25         {'R@3': 0.4128, 'R@5': 0.4652, 'R@8': 0.5236, 'R@10': 0.551, 'R@8_by_category': {'multi-hop': 0.162, 'temporal': 0.81, 'open-domain': 0.273, 'single-hop': 0.526}}
+  dense+bm25   {'R@3': 0.3944, 'R@5': 0.4832, 'R@8': 0.5431, 'R@10': 0.5728, 'R@8_by_category': {'multi-hop': 0.197, 'temporal': 0.825, 'open-domain': 0.227, 'single-hop': 0.548}}
+  ours_graph   {'R@3': 0.3403, 'R@5': 0.4097, 'R@8': 0.4779, 'R@10': 0.5017, 'R@8_by_category': {'multi-hop': 0.195, 'temporal': 0.651, 'open-domain': 0.273, 'single-hop': 0.509}}
+  ours_full    {'R@3': 0.4109, 'R@5': 0.4738, 'R@8': 0.5395, 'R@10': 0.5674, 'R@8_by_category': {'multi-hop': 0.235, 'temporal': 0.778, 'open-domain': 0.227, 'single-hop': 0.553}}
+  QA dense+bm25  {'n': 58, 'score': 0.301, 'by_category': {'multi-hop': 0.106, 'temporal': 0.644, 'open-domain': 0.1, 'single-hop': 0.326}, 'prompt_tokens': 32161, 'completion_tokens': 2889, 'reasoning_tokens': 2176, 'tokens_per_question': 604.3}
+  QA ours_full   {'n': 58, 'score': 0.335, 'by_category': {'multi-hop': 0.158, 'temporal': 0.63, 'open-domain': 0.097, 'single-hop': 0.423}, 'prompt_tokens': 31653, 'completion_tokens': 3091, 'reasoning_tokens': 2328, 'tokens_per_question': 599.0}
+saved D:\MyDownloads\Gliner-Relex\bench\results\memory_locomo.json
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 831.28it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 1978.27it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Traceback (most recent call last):
+  File "D:\MyDownloads\Gliner-Relex\bench\common.py", line 121, in chat
+    with urllib.request.urlopen(req, timeout=90) as r:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 525, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 634, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 563, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\urllib\request.py", line 643, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too Many Requests
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "D:\MyDownloads\Gliner-Relex\bench\run_memory.py", line 222, in <module>
+    main()
+  File "D:\MyDownloads\Gliner-Relex\bench\run_memory.py", line 202, in main
+    ans, _ = llm.chat(sysm, qa_prompt(f"{it['q']} (today is {it['qdate']})", ctx, 600), max_tokens=60)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\MyDownloads\Gliner-Relex\bench\common.py", line 143, in chat
+    raise RuntimeError("Groq daily token limit reached: " + msg)
+RuntimeError: Groq daily token limit reached: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k9yww71qfp4ap1d8fknjz6hb` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199681, Re
+[lme 1/24] knowledge-update         turns= 24 gold=2 ingest=10s
+[lme 2/24] knowledge-update         turns= 24 gold=2 ingest=7s
+[lme 3/24] knowledge-update         turns= 24 gold=2 ingest=5s
+[lme 4/24] knowledge-update         turns= 24 gold=2 ingest=5s
+[lme 5/24] multi-session            turns= 24 gold=2 ingest=6s
+[lme 6/24] multi-session            turns= 60 gold=5 ingest=15s
+[lme 7/24] multi-session            turns= 24 gold=2 ingest=5s
+[lme 8/24] multi-session            turns= 22 gold=2 ingest=6s
+[lme 9/24] single-session-assistant turns= 14 gold=1 ingest=3s
+[lme 10/24] single-session-assistant turns= 24 gold=1 ingest=4s
+[lme 11/24] single-session-assistant turns=  6 gold=1 ingest=1s
+[lme 12/24] single-session-assistant turns=  6 gold=1 ingest=1s
+[lme 13/24] single-session-preference turns= 12 gold=2 ingest=4s
+[lme 14/24] single-session-preference turns= 14 gold=3 ingest=4s
+[lme 15/24] single-session-preference turns= 14 gold=2 ingest=3s
+[lme 16/24] single-session-preference turns= 20 gold=1 ingest=5s
+[lme 17/24] single-session-user      turns= 12 gold=1 ingest=4s
+[lme 18/24] single-session-user      turns= 10 gold=1 ingest=3s
+[lme 19/24] single-session-user      turns= 12 gold=1 ingest=4s
+[lme 20/24] single-session-user      turns= 12 gold=1 ingest=4s
+[lme 21/24] temporal-reasoning       turns= 34 gold=1 ingest=10s
+[lme 22/24] temporal-reasoning       turns= 24 gold=1 ingest=6s
+[lme 23/24] temporal-reasoning       turns= 24 gold=2 ingest=6s
+[lme 24/24] temporal-reasoning       turns= 12 gold=1 ingest=4s
+  dense        {'R@3': 0.5639, 'R@5': 0.6194, 'R@8': 0.8153, 'R@10': 0.9, 'R@8_by_category': {'knowledge-update': 0.625, 'multi-session': 0.725, 'single-session-assistant': 1.0, 'single-session-preference': 0.792, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+  bm25         {'R@3': 0.5292, 'R@5': 0.6542, 'R@8': 0.7514, 'R@10': 0.8069, 'R@8_by_category': {'knowledge-update': 0.875, 'multi-session': 0.55, 'single-session-assistant': 0.75, 'single-session-preference': 0.458, 'single-session-user': 1.0, 'temporal-reasoning': 0.875}}
+  dense+bm25   {'R@3': 0.5708, 'R@5': 0.7236, 'R@8': 0.7861, 'R@10': 0.8778, 'R@8_by_category': {'knowledge-update': 0.75, 'multi-session': 0.675, 'single-session-assistant': 0.75, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.625}}
+  ours_graph   {'R@3': 0.5278, 'R@5': 0.7028, 'R@8': 0.7861, 'R@10': 0.8625, 'R@8_by_category': {'knowledge-update': 0.625, 'multi-session': 0.55, 'single-session-assistant': 1.0, 'single-session-preference': 0.792, 'single-session-user': 1.0, 'temporal-reasoning': 0.75}}
+  ours_full    {'R@3': 0.5847, 'R@5': 0.6194, 'R@8': 0.8569, 'R@10': 0.8986, 'R@8_by_category': {'knowledge-update': 0.75, 'multi-session': 0.85, 'single-session-assistant': 1.0, 'single-session-preference': 0.917, 'single-session-user': 1.0, 'temporal-reasoning': 0.625}}
+  QA dense+bm25  {'n': 24, 'score': 0.542, 'by_category': {'knowledge-update': 0.5, 'multi-session': 0.75, 'single-session-assistant': 0.75, 'single-session-preference': 0.0, 'single-session-user': 1.0, 'temporal-reasoning': 0.25}, 'prompt_tokens': 26195, 'completion_tokens': 2141, 'reasoning_tokens': 1486, 'tokens_per_question': 1180.7}
+[groq] 429 -> sleeping 21s :: {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organization `o

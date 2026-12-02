@@ -1,0 +1,298 @@
+{
+ "bench": "lme",
+ "k": 8,
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "load_seconds": 24.9,
+ "build_seconds": 176.9,
+ "items": 24,
+ "per_conv": [
+  {
+   "q": 0,
+   "type": "knowledge-update",
+   "turns": 24,
+   "ingest_seconds": 14.6,
+   "entities": 51
+  },
+  {
+   "q": 1,
+   "type": "knowledge-update",
+   "turns": 24,
+   "ingest_seconds": 7.6,
+   "entities": 56
+  },
+  {
+   "q": 2,
+   "type": "knowledge-update",
+   "turns": 24,
+   "ingest_seconds": 7.3,
+   "entities": 58
+  },
+  {
+   "q": 3,
+   "type": "knowledge-update",
+   "turns": 24,
+   "ingest_seconds": 8.5,
+   "entities": 61
+  },
+  {
+   "q": 4,
+   "type": "multi-session",
+   "turns": 24,
+   "ingest_seconds": 6.7,
+   "entities": 71
+  },
+  {
+   "q": 5,
+   "type": "multi-session",
+   "turns": 60,
+   "ingest_seconds": 18.5,
+   "entities": 201
+  },
+  {
+   "q": 6,
+   "type": "multi-session",
+   "turns": 24,
+   "ingest_seconds": 5.8,
+   "entities": 98
+  },
+  {
+   "q": 7,
+   "type": "multi-session",
+   "turns": 22,
+   "ingest_seconds": 8.4,
+   "entities": 47
+  },
+  {
+   "q": 8,
+   "type": "single-session-assistant",
+   "turns": 14,
+   "ingest_seconds": 3.2,
+   "entities": 34
+  },
+  {
+   "q": 9,
+   "type": "single-session-assistant",
+   "turns": 24,
+   "ingest_seconds": 4.0,
+   "entities": 37
+  },
+  {
+   "q": 10,
+   "type": "single-session-assistant",
+   "turns": 6,
+   "ingest_seconds": 1.7,
+   "entities": 23
+  },
+  {
+   "q": 11,
+   "type": "single-session-assistant",
+   "turns": 6,
+   "ingest_seconds": 1.4,
+   "entities": 7
+  },
+  {
+   "q": 12,
+   "type": "single-session-preference",
+   "turns": 12,
+   "ingest_seconds": 5.6,
+   "entities": 46
+  },
+  {
+   "q": 13,
+   "type": "single-session-preference",
+   "turns": 14,
+   "ingest_seconds": 5.3,
+   "entities": 58
+  },
+  {
+   "q": 14,
+   "type": "single-session-preference",
+   "turns": 14,
+   "ingest_seconds": 3.4,
+   "entities": 80
+  },
+  {
+   "q": 15,
+   "type": "single-session-preference",
+   "turns": 20,
+   "ingest_seconds": 6.6,
+   "entities": 45
+  },
+  {
+   "q": 16,
+   "type": "single-session-user",
+   "turns": 12,
+   "ingest_seconds": 6.7,
+   "entities": 30
+  },
+  {
+   "q": 17,
+   "type": "single-session-user",
+   "turns": 10,
+   "ingest_seconds": 3.7,
+   "entities": 26
+  },
+  {
+   "q": 18,
+   "type": "single-session-user",
+   "turns": 12,
+   "ingest_seconds": 4.9,
+   "entities": 61
+  },
+  {
+   "q": 19,
+   "type": "single-session-user",
+   "turns": 12,
+   "ingest_seconds": 4.4,
+   "entities": 74
+  },
+  {
+   "q": 20,
+   "type": "temporal-reasoning",
+   "turns": 34,
+   "ingest_seconds": 15.3,
+   "entities": 169
+  },
+  {
+   "q": 21,
+   "type": "temporal-reasoning",
+   "turns": 24,
+   "ingest_seconds": 14.1,
+   "entities": 79
+  },
+  {
+   "q": 22,
+   "type": "temporal-reasoning",
+   "turns": 24,
+   "ingest_seconds": 8.3,
+   "entities": 124
+  },
+  {
+   "q": 23,
+   "type": "temporal-reasoning",
+   "turns": 12,
+   "ingest_seconds": 6.2,
+   "entities": 64
+  }
+ ],
+ "retrieval": {
+  "dense": {
+   "R@3": 0.5639,
+   "R@5": 0.6194,
+   "R@8": 0.8153,
+   "R@10": 0.9,
+   "R@8_by_category": {
+    "knowledge-update": 0.625,
+    "multi-session": 0.725,
+    "single-session-assistant": 1.0,
+    "single-session-preference": 0.792,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.75
+   }
+  },
+  "bm25": {
+   "R@3": 0.5292,
+   "R@5": 0.6542,
+   "R@8": 0.7514,
+   "R@10": 0.8069,
+   "R@8_by_category": {
+    "knowledge-update": 0.875,
+    "multi-session": 0.55,
+    "single-session-assistant": 0.75,
+    "single-session-preference": 0.458,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.875
+   }
+  },
+  "dense+bm25": {
+   "R@3": 0.5708,
+   "R@5": 0.7236,
+   "R@8": 0.7861,
+   "R@10": 0.8778,
+   "R@8_by_category": {
+    "knowledge-update": 0.75,
+    "multi-session": 0.675,
+    "single-session-assistant": 0.75,
+    "single-session-preference": 0.917,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.625
+   }
+  },
+  "ours_graph": {
+   "R@3": 0.5278,
+   "R@5": 0.7028,
+   "R@8": 0.7861,
+   "R@10": 0.8625,
+   "R@8_by_category": {
+    "knowledge-update": 0.625,
+    "multi-session": 0.55,
+    "single-session-assistant": 1.0,
+    "single-session-preference": 0.792,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.75
+   }
+  },
+  "ours_full": {
+   "R@3": 0.5847,
+   "R@5": 0.6194,
+   "R@8": 0.8569,
+   "R@10": 0.8986,
+   "R@8_by_category": {
+    "knowledge-update": 0.75,
+    "multi-session": 0.85,
+    "single-session-assistant": 1.0,
+    "single-session-preference": 0.917,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.625
+   }
+  }
+ },
+ "qa": {
+  "dense+bm25": {
+   "n": 24,
+   "score": 0.542,
+   "by_category": {
+    "knowledge-update": 0.5,
+    "multi-session": 0.75,
+    "single-session-assistant": 0.75,
+    "single-session-preference": 0.0,
+    "single-session-user": 1.0,
+    "temporal-reasoning": 0.25
+   },
+   "prompt_tokens": 26195,
+   "completion_tokens": 2141,
+   "reasoning_tokens": 1486,
+   "tokens_per_question": 1180.7
+  },
+  "ours_full": {
+   "n": 0,
+   "error": "Groq daily token limit reached: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k9yww71qfp4ap1d8fknjz6hb` service"
+  }
+ },
+ "profile": {
+  "gliner_inference": {
+   "seconds": 142.88,
+   "calls": 715
+  },
+  "embedding": {
+   "seconds": 26.84,
+   "calls": 763
+  },
+  "query_entity_linking": {
+   "seconds": 3.71,
+   "calls": 24
+  },
+  "entity_resolution": {
+   "seconds": 2.58,
+   "calls": 2713
+  },
+  "label_retrieval": {
+   "seconds": 0.67,
+   "calls": 1382
+  },
+  "ppr": {
+   "seconds": 0.08,
+   "calls": 24
+  }
+ }
+}

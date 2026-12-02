@@ -1,0 +1,12 @@
+[hotpotqa] questions=6 passages=60
+Fetching 10 files:   0%|          | 0/10 [00:00<?, ?it/s]Fetching 10 files: 100%|##########| 10/10 [00:00<00:00, 838.59it/s]
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 3013.86it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[ingest] 36s for 60 passages -> {'units': 60, 'entities': 360, 'rel_edges': 275, 'mention_edges': 424}
+  dense        {'R@2': 0.4167, 'R@5': 0.6667, 'R@10': 0.9167, 'ms_per_query': 0.0}
+  bm25         {'R@2': 0.25, 'R@5': 0.5, 'R@10': 1.0, 'ms_per_query': 0.3}
+  dense+bm25   {'R@2': 0.4167, 'R@5': 0.5, 'R@10': 1.0, 'ms_per_query': 0.1}
+  ours_graph   {'R@2': 0.5833, 'R@5': 0.9167, 'R@10': 1.0, 'ms_per_query': 200.4}
+  ours_hybrid  {'R@2': 0.4167, 'R@5': 0.75, 'R@10': 1.0, 'ms_per_query': 200.5}
+  ours_full    {'R@2': 0.4167, 'R@5': 0.6667, 'R@10': 1.0, 'ms_per_query': 200.4}
+saved D:\MyDownloads\Gliner-Relex\bench\results\rag_hotpotqa_smoke_opt2.json

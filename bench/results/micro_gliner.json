@@ -1,0 +1,49 @@
+{
+ "model": "knowledgator/gliner-relex-base-v1.0",
+ "passages": 96,
+ "results": {
+  "fp32 per-call": {
+   "seconds": 6.13,
+   "ms_per_passage": 63.8,
+   "entity_agreement": 1.0,
+   "relation_agreement": 1.0
+  },
+  "fp32 batch=4": {
+   "seconds": 7.8,
+   "ms_per_passage": 81.2,
+   "entity_agreement": 1.0,
+   "relation_agreement": 1.0
+  },
+  "fp32 batch=8": {
+   "seconds": 36.84,
+   "ms_per_passage": 383.8,
+   "entity_agreement": 1.0,
+   "relation_agreement": 1.0
+  },
+  "fp32 batch=16": {
+   "seconds": 77.17,
+   "ms_per_passage": 803.8,
+   "entity_agreement": 1.0,
+   "relation_agreement": 1.0
+  },
+  "fp16 batch=1": {
+   "seconds": 8.82,
+   "ms_per_passage": 91.9,
+   "entity_agreement": 0.9991,
+   "relation_agreement": 0.9982
+  },
+  "fp16 batch=8": {
+   "seconds": 16.8,
+   "ms_per_passage": 175.0,
+   "entity_agreement": 0.9991,
+   "relation_agreement": 0.9976
+  },
+  "fp16 batch=16": {
+   "seconds": 38.82,
+   "ms_per_passage": 404.3,
+   "entity_agreement": 0.9991,
+   "relation_agreement": 0.9972
+  },
+  "peak_vram_mb": 6785
+ }
+}

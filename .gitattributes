@@ -1,0 +1,6 @@
+* text=auto
+*.pdf binary
+*.docx binary
+*.png binary
+*.npy binary
+*.pkl binary

@@ -1,0 +1,31 @@
+{
+ "legacy_scan": {
+  "total_ingest_s": 16.9,
+  "entity_resolution_s": 9.99,
+  "signature": {
+   "entities": 1694,
+   "aliases": 2700,
+   "rels": 1386,
+   "mentions": 2227,
+   "sha": "d6deeb0e41139e93"
+  }
+ },
+ "indexed": {
+  "total_ingest_s": 6.0,
+  "entity_resolution_s": 1.6,
+  "signature": {
+   "entities": 1694,
+   "aliases": 2700,
+   "rels": 1386,
+   "mentions": 2227,
+   "sha": "d6deeb0e41139e93"
+  }
+ },
+ "identical_graph": true,
+ "resolution_speedup": 6.24,
+ "ingest_speedup": 2.82,
+ "extractor": {
+  "hits": 933,
+  "misses": 0
+ }
+}

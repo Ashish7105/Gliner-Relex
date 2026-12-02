@@ -1,0 +1,96 @@
+{
+ "before": {
+  "entities": 21,
+  "merged_entities": 0,
+  "mentions": 50,
+  "documents": 6,
+  "active_facts": 24,
+  "current_facts": 23,
+  "closed_facts": 1,
+  "quarantined": 2,
+  "retracted": 0,
+  "orphan_rate": 0.095,
+  "orphans": [
+   "NABH",
+   "Google Ads budget"
+  ],
+  "provenance_orphans": 0,
+  "duplicate_rate": 0.0,
+  "possible_same_as_pending": 0,
+  "review_queue_size": 4,
+  "changesets": 3,
+  "label_duplicate_pairs": 0,
+  "labels_by_status": {
+   "seed": 20
+  },
+  "relation_labels": 10,
+  "undo_rate": 0.0,
+  "healer_paused": false,
+  "open_issues": 0
+ },
+ "after": {
+  "entities": 21,
+  "merged_entities": 0,
+  "mentions": 50,
+  "documents": 6,
+  "active_facts": 23,
+  "current_facts": 22,
+  "closed_facts": 1,
+  "quarantined": 3,
+  "retracted": 2,
+  "orphan_rate": 0.095,
+  "orphans": [
+   "finance team",
+   "Google Ads"
+  ],
+  "provenance_orphans": 0,
+  "duplicate_rate": 0.0,
+  "possible_same_as_pending": 0,
+  "review_queue_size": 5,
+  "changesets": 8,
+  "label_duplicate_pairs": 0,
+  "labels_by_status": {
+   "seed": 20
+  },
+  "relation_labels": 10,
+  "undo_rate": 0.0,
+  "healer_paused": false,
+  "open_issues": 5
+ },
+ "eval": {
+  "triples": {
+   "tp": 6,
+   "fp": 14,
+   "fn": 4,
+   "precision": 0.3,
+   "recall": 0.6,
+   "f1": 0.4
+  },
+  "resolution": {
+   "labelled_mentions": 7,
+   "pairs": 21,
+   "false_merge_pairs": 0,
+   "false_merge_rate": 0.0,
+   "split_pairs": 0,
+   "fragmentation_rate": 0.0
+  }
+ },
+ "heal": {
+  "report": {
+   "stale_flagged": 0,
+   "issues_processed": 11,
+   "sent_to_review": 4,
+   "applied_add_fact": 1,
+   "snoozed_unchanged": 4
+  },
+  "issues": {
+   "contradiction:open": 2,
+   "functional_conflict:in_review": 1,
+   "orphan:in_review": 1,
+   "orphan:resolved": 1,
+   "schema_violation:in_review": 2
+  },
+  "review_open": 8,
+  "paused": false
+ }
+}
